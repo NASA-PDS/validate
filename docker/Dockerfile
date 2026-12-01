@@ -5,7 +5,7 @@ FROM eclipse-temurin:25-jre-alpine
 # bash, GNU parallel, and bc for the bundled validate-bundle helper
 # script (bin/validate-bundle), which needs all three and isn't
 # POSIX-sh-only.
-RUN apk update && apk upgrade --no-cache && apk add --no-cache bash parallel bc
+RUN apk update && apk upgrade --no-cache && apk add --no-cache bash parallel bc musl-utils
 
 ARG tar_file
 
