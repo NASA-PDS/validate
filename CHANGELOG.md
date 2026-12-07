@@ -1,6 +1,6 @@
 # Changelog
 
-## [«unknown»](https://github.com/NASA-PDS/validate/tree/«unknown») (2026-11-12)
+## [«unknown»](https://github.com/NASA-PDS/validate/tree/«unknown») (2026-12-01)
 
 [Full Changelog](https://github.com/NASA-PDS/validate/compare/v5.0.0...«unknown»)
 
