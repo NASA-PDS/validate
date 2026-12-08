@@ -378,7 +378,7 @@ public class ValidateLauncher {
         if (!c.exists()) {
           throw new Exception("Configuration file does not exist: " + c);
         }
-        query(c);
+        query(c, line.hasOption(Flag.CATALOG.getShortName()));
       } else if (Flag.REPORT.getShortName().equals(o.getOpt())) {
         this.reportFile = new File(o.getValue());
       } else if (Flag.LOCAL.getShortName().equals(o.getOpt())) {
@@ -720,6 +720,10 @@ public class ValidateLauncher {
    * @throws ConfigurationException If an error occurred while querying the configuration file.
    */
   public void query(File configuration) throws ConfigurationException {
+    query(configuration, false);
+  }
+
+  private void query(File configuration, boolean cliCatalogProvided) throws ConfigurationException {
     try {
       Parameters params = new Parameters();
       FileBasedConfigurationBuilder<PropertiesConfiguration> builder =
@@ -758,6 +762,14 @@ public class ValidateLauncher {
       }
       if (config.containsKey(ConfigKey.VERBOSE)) {
         setSeverity(config.getShort(ConfigKey.VERBOSE));
+      }
+      if (!cliCatalogProvided && config.containsKey(ConfigKey.CATALOG)) {
+        List<String> configCatalogs = Utility.removeQuotes(config.getList(ConfigKey.CATALOG));
+        configCatalogs.removeIf(String::isEmpty);
+        if (!configCatalogs.isEmpty()) {
+          setCatalogs(configCatalogs);
+          setForce(false);
+        }
       }
       if (config.containsKey(ConfigKey.SCHEMA)) {
         // Removes quotes surrounding each pattern being specified
