@@ -378,7 +378,7 @@ public class ValidateLauncher {
         if (!c.exists()) {
           throw new Exception("Configuration file does not exist: " + c);
         }
-        query(c);
+        query(c, line.hasOption(Flag.CATALOG.getShortName()));
       } else if (Flag.REPORT.getShortName().equals(o.getOpt())) {
         this.reportFile = new File(o.getValue());
       } else if (Flag.LOCAL.getShortName().equals(o.getOpt())) {
@@ -720,190 +720,201 @@ public class ValidateLauncher {
    * @throws ConfigurationException If an error occurred while querying the configuration file.
    */
   public void query(File configuration) throws ConfigurationException {
+    query(configuration, false);
+  }
+
+  private void query(File configuration, boolean cliCatalogProvided) throws ConfigurationException {
     try {
-      Parameters params = new Parameters();
-      FileBasedConfigurationBuilder<PropertiesConfiguration> builder =
-          new FileBasedConfigurationBuilder<>(PropertiesConfiguration.class)
-              .configure(params.properties()
-                  .setFile(configuration)
-                  .setListDelimiterHandler(new DefaultListDelimiterHandler(',')));
-      Configuration config = builder.getConfiguration();
-      Iterator<String> keys = config.getKeys();
-      String unknowns = "";
-
-      while (keys.hasNext()) {
-        String key = keys.next();
-        if (!ConfigKey.ALL_KEYWORDS.contains(key)) {
-          if (unknowns.isBlank())
-            unknowns = key;
-          else
-            unknowns += ", " + key;
-        }
-      }
-      if (!unknowns.isBlank()) {
-        throw new UnrecognizedOptionException(
-            "Unrecognized keyword(s) in given configuration file: " + unknowns);
-      }
-
-      List<String> targetList = new ArrayList<>();
+      Configuration config = readConfiguration(configuration);
+      validateConfigurationKeys(config);
       if (config.isEmpty()) {
         throw new ConfigurationException("Configuration file is empty: " + configuration);
       }
+
       if (config.containsKey(ConfigKey.REPORT)) {
         this.reportFile = new File(config.getString(ConfigKey.REPORT));
       }
+      List<String> targetList = new ArrayList<>();
       if (config.containsKey(ConfigKey.TARGET)) {
-        // Removes quotes surrounding each pattern being specified
         targetList = Utility.removeQuotes(config.getList(ConfigKey.TARGET));
       }
       if (config.containsKey(ConfigKey.VERBOSE)) {
         setSeverity(config.getShort(ConfigKey.VERBOSE));
       }
-      if (config.containsKey(ConfigKey.SCHEMA)) {
-        // Removes quotes surrounding each pattern being specified
-        List<String> list = Utility.removeQuotes(config.getList(ConfigKey.SCHEMA));
-        setSchemas(list);
-        setForce(false);
-      }
-      if (config.containsKey(ConfigKey.SCHEMATRON)) {
-        // Removes quotes surrounding each pattern being specified
-        List<String> list = Utility.removeQuotes(config.getList(ConfigKey.SCHEMATRON));
-        setSchematrons(list);
-        setForce(false);
-      }
+      configureSchemaValidation(config, cliCatalogProvided);
       if (config.containsKey(ConfigKey.LOCAL)) {
-        if (config.getBoolean(ConfigKey.LOCAL)) {
-          setTraverse(false);
-        } else {
-          setTraverse(true);
-        }
+        setTraverse(!config.getBoolean(ConfigKey.LOCAL));
       }
       if (config.containsKey(ConfigKey.STYLE)) {
         setReportStyle(config.getString(ConfigKey.STYLE));
       }
-      /** Deprecated per issue-23. Add deprecation warning message **/
-      if (config.containsKey(ConfigKey.MODEL)) {
-        deprecatedFlagWarning = true;
-      }
-      if (config.containsKey(ConfigKey.FORCE)) {
-        deprecatedFlagWarning = true;
-      }
-      if (config.containsKey(ConfigKey.CHECKSUM)) {
-        setChecksumManifest(config.getString(ConfigKey.CHECKSUM));
-      }
-      if (config.containsKey(ConfigKey.BASE_PATH)) {
-        setManifestBasePath(config.getString(ConfigKey.BASE_PATH));
-      }
-      if (config.containsKey(ConfigKey.RULE)) {
-        setValidationRule(config.getString(ConfigKey.RULE));
-      }
-      if (config.containsKey(ConfigKey.NO_DATA)) {
-        if (config.getBoolean(ConfigKey.NO_DATA)) {
-          setContentValidation(false);
-        } else {
-          setContentValidation(true);
-        }
-        deprecatedFlagWarning = true;
-      }
-      if (config.containsKey(ConfigKey.SKIP_CONTENT_VALIDATION)) {
-        if (config.getBoolean(ConfigKey.SKIP_CONTENT_VALIDATION)) {
-          setContentValidation(false);
-          FlagsUtil.setContentValidationFlag(false);
-        } else {
-          setContentValidation(true);
-          FlagsUtil.setContentValidationFlag(true);
-        }
-      }
-      if (config.containsKey(ConfigKey.SKIP_CONTEXT_REFERENCE_CHECK)) {
-        if (config.getBoolean(ConfigKey.SKIP_CONTEXT_REFERENCE_CHECK)) {
-          setContextReferenceCheck(false);
-        } else {
-          setContextReferenceCheck(true);
-        }
-      }
-      if (config.containsKey(ConfigKey.CHECK_INBETWEEN_FIELDS)) {
-        if (config.getBoolean(ConfigKey.CHECK_INBETWEEN_FIELDS)) {
-          setCheckInbetweenFields(true);
-        } else {
-          setCheckInbetweenFields(false);
-        }
-      }
-      if (config.containsKey(ConfigKey.STRICT_FIELD_CHECKS)) {
-        if (config.getBoolean(ConfigKey.STRICT_FIELD_CHECKS)) {
-          setCheckInbetweenFields(true);
-        } else {
-          setCheckInbetweenFields(false);
-        }
-      }
-      if (config.containsKey(ConfigKey.SKIP_PRODUCT_VALIDATION)) {
-        setSkipProductValidation(true);
-        FlagsUtil.setSkipProductValidation(true);
-      }
-      if (config.containsKey(ConfigKey.MAX_ERRORS)) {
-        setMaxErrors(config.getLong(ConfigKey.MAX_ERRORS));
-      }
-      if (config.containsKey(ConfigKey.EVERY_N)) {
-        setEveryN(config.getInt(ConfigKey.EVERY_N));
-      }
-      if (config.containsKey(ConfigKey.PROGRESS_N)) {
-        EveryNCounter.getInstance().setProgressN (config.getInt(ConfigKey.PROGRESS_N));
-      }
-      if (config.containsKey(ConfigKey.DISABLE_CONTEXT_MISMATCH_WARNINGS)) {
-        contextMismatchAsWarn = false;
-        setContextMismatchAsWarn(false);
-      }
-      if (config.containsKey(ConfigKey.COMPLETE_DESCRIPTIONS)) {
-        setCompleteDescriptions(true);
-      }
-      if (config.containsKey(ConfigKey.PDF_ERROR_DIR)) {
-        setPDFErrorDir(config.getString(ConfigKey.PDF_ERROR_DIR));
-      }
-      if (config.containsKey(ConfigKey.SPOT_CHECK_DATA)) {
-        setSpotCheckData(config.getInt(ConfigKey.SPOT_CHECK_DATA));
-      }
-      if (config.containsKey(ConfigKey.ALLOW_UNLABELED_FILES)) {
-        setAllowUnlabeledFiles(true);
-      }
-      if (config.containsKey(ConfigKey.SKIP_STRICT_COLLECTION_MEMBERSHIP)) {
-        setSkipStrictCollectionMembership(true);
-        FlagsUtil.setSkipStrictCollectionMembership(true);
-      }
-      if (config.containsKey(ConfigKey.LATEST_JSON_FILE)) {
-        setUpdateRegisteredProducts(true);
-      }
-      if (config.containsKey(ConfigKey.NONREGPROD_JSON_FILE)) {
-        nonRegisteredProductsFile = new File(config.getString(ConfigKey.NONREGPROD_JSON_FILE));
-        setNonRegisteredProducts(true);
-      }
-
-      if (config.containsKey(ConfigKey.SKIP_CONTEXT_VALIDATION)) {
-        if (config.getBoolean(ConfigKey.SKIP_CONTEXT_VALIDATION)) {
-          setValidateContext(false);
-        }
-      }
-      if (config.containsKey(ConfigKey.TARGET_MANIFEST)) {
-        String fileName = config.getString(ConfigKey.TARGET_MANIFEST);
-        File listF = new File(fileName);
-        if (!listF.exists()) {
-          throw new Exception("The file of target list does not exist: " + fileName);
-        }
-        List<String> listTgt;
-        try (Stream<String> lines = Files.lines(Paths.get(fileName))) {
-          listTgt = lines.collect(Collectors.toList());
-        }
-        targetList.addAll(listTgt);
-      }
-
-      if (!targetList.isEmpty()) {
-        setTargets(targetList);
-      }
-
+      configureValidationRuleAndChecksum(config);
+      configureProductValidation(config);
+      configureRunOptions(config);
+      configureTargets(config, targetList);
       if (config.containsKey(ConfigKey.EXTENSION)) {
         setLabelExtension(ConfigKey.EXTENSION);
       }
-
     } catch (Exception e) {
-      throw new ConfigurationException(e.getMessage());
+      throw new ConfigurationException(e.getMessage(), e);
+    }
+  }
+
+  private static Configuration readConfiguration(File configuration) throws ConfigurationException {
+    Parameters params = new Parameters();
+    FileBasedConfigurationBuilder<PropertiesConfiguration> builder =
+        new FileBasedConfigurationBuilder<>(PropertiesConfiguration.class)
+            .configure(params.properties()
+                .setFile(configuration)
+                .setListDelimiterHandler(new DefaultListDelimiterHandler(',')));
+    return builder.getConfiguration();
+  }
+
+  private static void validateConfigurationKeys(Configuration config)
+      throws UnrecognizedOptionException {
+    List<String> unknownKeys = new ArrayList<>();
+    Iterator<String> keys = config.getKeys();
+    while (keys.hasNext()) {
+      String key = keys.next();
+      if (!ConfigKey.ALL_KEYWORDS.contains(key)
+          && (!unknownKeys.isEmpty() || !key.isBlank())) {
+        unknownKeys.add(key);
+      }
+    }
+    if (!unknownKeys.isEmpty()) {
+      throw new UnrecognizedOptionException(
+          "Unrecognized keyword(s) in given configuration file: " + String.join(", ", unknownKeys));
+    }
+  }
+
+  private void configureSchemaValidation(Configuration config, boolean cliCatalogProvided)
+      throws MalformedURLException {
+    if (!cliCatalogProvided && config.containsKey(ConfigKey.CATALOG)) {
+      List<String> configCatalogs = Utility.removeQuotes(config.getList(ConfigKey.CATALOG));
+      configCatalogs.removeIf(String::isEmpty);
+      if (!configCatalogs.isEmpty()) {
+        setCatalogs(configCatalogs);
+        setForce(false);
+      }
+    }
+    if (config.containsKey(ConfigKey.SCHEMA)) {
+      // Removes quotes surrounding each pattern being specified
+      List<String> list = Utility.removeQuotes(config.getList(ConfigKey.SCHEMA));
+      setSchemas(list);
+      setForce(false);
+    }
+    if (config.containsKey(ConfigKey.SCHEMATRON)) {
+      // Removes quotes surrounding each pattern being specified
+      List<String> list = Utility.removeQuotes(config.getList(ConfigKey.SCHEMATRON));
+      setSchematrons(list);
+      setForce(false);
+    }
+  }
+
+  private void configureValidationRuleAndChecksum(Configuration config) throws MalformedURLException {
+    // Deprecated per issue #23.
+    if (config.containsKey(ConfigKey.MODEL)) {
+      deprecatedFlagWarning = true;
+    }
+    if (config.containsKey(ConfigKey.FORCE)) {
+      deprecatedFlagWarning = true;
+    }
+    if (config.containsKey(ConfigKey.CHECKSUM)) {
+      setChecksumManifest(config.getString(ConfigKey.CHECKSUM));
+    }
+    if (config.containsKey(ConfigKey.BASE_PATH)) {
+      setManifestBasePath(config.getString(ConfigKey.BASE_PATH));
+    }
+    if (config.containsKey(ConfigKey.RULE)) {
+      setValidationRule(config.getString(ConfigKey.RULE));
+    }
+  }
+
+  private void configureProductValidation(Configuration config) {
+    if (config.containsKey(ConfigKey.NO_DATA)) {
+      setContentValidation(!config.getBoolean(ConfigKey.NO_DATA));
+      deprecatedFlagWarning = true;
+    }
+    if (config.containsKey(ConfigKey.SKIP_CONTENT_VALIDATION)) {
+      boolean validateContent = !config.getBoolean(ConfigKey.SKIP_CONTENT_VALIDATION);
+      setContentValidation(validateContent);
+      FlagsUtil.setContentValidationFlag(validateContent);
+    }
+    if (config.containsKey(ConfigKey.SKIP_CONTEXT_REFERENCE_CHECK)) {
+      setContextReferenceCheck(!config.getBoolean(ConfigKey.SKIP_CONTEXT_REFERENCE_CHECK));
+    }
+    if (config.containsKey(ConfigKey.CHECK_INBETWEEN_FIELDS)) {
+      setCheckInbetweenFields(config.getBoolean(ConfigKey.CHECK_INBETWEEN_FIELDS));
+    }
+    if (config.containsKey(ConfigKey.STRICT_FIELD_CHECKS)) {
+      setCheckInbetweenFields(config.getBoolean(ConfigKey.STRICT_FIELD_CHECKS));
+    }
+    if (config.containsKey(ConfigKey.SKIP_PRODUCT_VALIDATION)) {
+      setSkipProductValidation(true);
+      FlagsUtil.setSkipProductValidation(true);
+    }
+  }
+
+  private void configureRunOptions(Configuration config) {
+    if (config.containsKey(ConfigKey.MAX_ERRORS)) {
+      setMaxErrors(config.getLong(ConfigKey.MAX_ERRORS));
+    }
+    if (config.containsKey(ConfigKey.EVERY_N)) {
+      setEveryN(config.getInt(ConfigKey.EVERY_N));
+    }
+    if (config.containsKey(ConfigKey.PROGRESS_N)) {
+      EveryNCounter.getInstance().setProgressN(config.getInt(ConfigKey.PROGRESS_N));
+    }
+    if (config.containsKey(ConfigKey.DISABLE_CONTEXT_MISMATCH_WARNINGS)) {
+      contextMismatchAsWarn = false;
+      setContextMismatchAsWarn(false);
+    }
+    if (config.containsKey(ConfigKey.COMPLETE_DESCRIPTIONS)) {
+      setCompleteDescriptions(true);
+    }
+    if (config.containsKey(ConfigKey.PDF_ERROR_DIR)) {
+      setPDFErrorDir(config.getString(ConfigKey.PDF_ERROR_DIR));
+    }
+    if (config.containsKey(ConfigKey.SPOT_CHECK_DATA)) {
+      setSpotCheckData(config.getInt(ConfigKey.SPOT_CHECK_DATA));
+    }
+    if (config.containsKey(ConfigKey.ALLOW_UNLABELED_FILES)) {
+      setAllowUnlabeledFiles(true);
+    }
+    if (config.containsKey(ConfigKey.SKIP_STRICT_COLLECTION_MEMBERSHIP)) {
+      setSkipStrictCollectionMembership(true);
+      FlagsUtil.setSkipStrictCollectionMembership(true);
+    }
+    if (config.containsKey(ConfigKey.LATEST_JSON_FILE)) {
+      setUpdateRegisteredProducts(true);
+    }
+    if (config.containsKey(ConfigKey.NONREGPROD_JSON_FILE)) {
+      nonRegisteredProductsFile = new File(config.getString(ConfigKey.NONREGPROD_JSON_FILE));
+      setNonRegisteredProducts(true);
+    }
+
+    if (config.containsKey(ConfigKey.SKIP_CONTEXT_VALIDATION)
+        && config.getBoolean(ConfigKey.SKIP_CONTEXT_VALIDATION)) {
+      setValidateContext(false);
+    }
+  }
+
+  private void configureTargets(Configuration config, List<String> targetList) throws IOException {
+    if (config.containsKey(ConfigKey.TARGET_MANIFEST)) {
+      String fileName = config.getString(ConfigKey.TARGET_MANIFEST);
+      File listF = new File(fileName);
+      if (!listF.exists()) {
+        throw new IOException("The file of target list does not exist: " + fileName);
+      }
+      List<String> listTgt;
+      try (Stream<String> lines = Files.lines(Paths.get(fileName))) {
+        listTgt = lines.collect(Collectors.toList());
+      }
+      targetList.addAll(listTgt);
+    }
+
+    if (!targetList.isEmpty()) {
+      setTargets(targetList);
     }
   }
 

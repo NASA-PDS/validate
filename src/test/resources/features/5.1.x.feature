@@ -23,4 +23,10 @@ Feature: 5.1.x
 # github1698: a Document_File declared as "PDF" (not "PDF/A") must not be checked for PDF/A conformance
 | 1698 | 1 | "github1698" | "--skip-context-validation -t {datasrc}/artemis2_lunar_targeting_package.xml" | "summary:productValidation:passed=1,summary:totalErrors=0,summary:totalWarnings=0" |
 
+# github150: resolve both local resources from the configured catalog list, ignoring blank entries.
+| 150 | 1 | "github150" | "--skip-context-validation -t {datasrc}/bundle_catalog_test.xml -c {datasrc}/valid.conf" | "exitCode=0,summary:productValidation:passed=1" |
+# A command-line catalog takes precedence regardless of the position of the configuration flag.
+| 150 | 2 | "github150" | "--skip-context-validation -t {datasrc}/bundle_catalog_test.xml -c {datasrc}/overridden.conf -C src/test/resources/github150/schema-catalog.xml src/test/resources/github150/schematron-catalog.xml" | "exitCode=0,summary:productValidation:passed=1" |
+| 150 | 3 | "github150" | "--skip-context-validation -t {datasrc}/bundle_catalog_test.xml --catalog src/test/resources/github150/schema-catalog.xml src/test/resources/github150/schematron-catalog.xml --config {datasrc}/overridden.conf" | "exitCode=0,summary:productValidation:passed=1" |
+
 #end
