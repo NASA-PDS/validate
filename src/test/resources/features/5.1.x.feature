@@ -15,6 +15,9 @@ Feature: 5.1.x
       | issueNumber | subtest | datasrc | args | expectation |
 #begin
 
+# github89: a missing table data file must not suppress content checks for later tables in the label.
+| 89 | 1 | "github89" | "--skip-context-validation --schema src/test/resources/github1542/PDS4_PDS_1Q00.xsd --schematron src/test/resources/github1542/PDS4_PDS_1Q00.sch -t {datasrc}/two_tables.xml" | "summary:totalErrors=2,summary:productValidation:failed=1,summary:messageTypes:error.label.missing_file=1,summary:messageTypes:error.table.field_value_data_type_mismatch=1" |
+
 # github1696: directory_path_name with a trailing slash caused File/Document_File references
 # to be registered with a doubled path separator, so the crawled on-disk file never matched
 # the registered reference and was spuriously flagged as unreferenced.
