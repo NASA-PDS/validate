@@ -13,12 +13,15 @@
 // $Id$
 package gov.nasa.pds.tools.validate.rule.pds4;
 
+import java.io.File;
 import java.io.IOException;
 import java.net.MalformedURLException;
 import java.net.URL;
 import java.nio.BufferUnderflowException;
+import java.nio.file.Files;
 import java.util.ArrayList;
 import java.util.Map;
+import org.apache.commons.io.FileUtils;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import com.opencsv.exceptions.CsvValidationException;
@@ -125,6 +128,13 @@ public class TableValidator implements DataObjectValidator {
   @Override
   public boolean validateDataObjectContents() throws InvalidTableException, IOException, Exception {
 		if (EveryNCounter.getInstance().getValue(EveryNCounter.Group.content_validation) % this.context.getEveryN() != 0) return true;
+
+    // File reference validation already reports missing files. Skip their contents so
+    // the remaining tables are still checked.
+    File localDataFile = FileUtils.toFile(this.dataFile);
+    if (localDataFile != null && Files.notExists(localDataFile.toPath())) {
+      return true;
+    }
 
     LOG.debug("START table content validation");
     LOG.debug("validateTableDataContents:getTarget() {}", this.context.getTarget());
