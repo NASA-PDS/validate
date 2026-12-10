@@ -127,13 +127,19 @@ public class TableValidator implements DataObjectValidator {
 
   @Override
   public boolean validateDataObjectContents() throws InvalidTableException, IOException, Exception {
-		if (EveryNCounter.getInstance().getValue(EveryNCounter.Group.content_validation) % this.context.getEveryN() != 0) return true;
-
-    // File reference validation already reports missing files. Skip their contents so
-    // the remaining tables are still checked.
-    File localDataFile = FileUtils.toFile(this.dataFile);
-    if (localDataFile != null && Files.notExists(localDataFile.toPath())) {
+    if (EveryNCounter.getInstance().getValue(EveryNCounter.Group.content_validation)
+        % this.context.getEveryN() != 0) {
       return true;
+    }
+
+    // File reference validation already reports missing local files. Leave URLs with an
+    // authority to the reader because FileUtils.toFile does not preserve the authority.
+    String authority = this.dataFile == null ? null : this.dataFile.getAuthority();
+    if (authority == null || authority.isEmpty()) {
+      File localDataFile = FileUtils.toFile(this.dataFile);
+      if (localDataFile != null && Files.notExists(localDataFile.toPath())) {
+        return true;
+      }
     }
 
     LOG.debug("START table content validation");
