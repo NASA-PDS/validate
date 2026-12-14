@@ -1,11 +1,12 @@
 # Changelog
 
-## [«unknown»](https://github.com/NASA-PDS/validate/tree/«unknown») (2026-12-01)
+## [«unknown»](https://github.com/NASA-PDS/validate/tree/«unknown») (2026-12-08)
 
 [Full Changelog](https://github.com/NASA-PDS/validate/compare/v5.0.0...«unknown»)
 
 **Defects:**
 
+- Validate .json not being updated anymore? [\#1735](https://github.com/NASA-PDS/validate/issues/1735) [[s.medium](https://github.com/NASA-PDS/validate/labels/s.medium)]
 - Validate gives errors for non PDF/A-compliant PDFs that do not claim to be PDF/A [\#1698](https://github.com/NASA-PDS/validate/issues/1698) [[s.high](https://github.com/NASA-PDS/validate/labels/s.high)]
 - Validate is issuing spurious WARNING messages for files associated with directory\_path\_name [\#1696](https://github.com/NASA-PDS/validate/issues/1696) [[s.medium](https://github.com/NASA-PDS/validate/labels/s.medium)]
 - validate does not exit non-zero when a fatal internal error occurs during validation [\#1691](https://github.com/NASA-PDS/validate/issues/1691) [[s.medium](https://github.com/NASA-PDS/validate/labels/s.medium)]
