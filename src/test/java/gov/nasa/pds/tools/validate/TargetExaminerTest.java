@@ -88,6 +88,25 @@ class TargetExaminerTest {
   }
 
   @Test
+  void reportsExternalEntitySourceAndLocation() throws Exception {
+    URL entity = write("entity.ent", "<item>\n  <value></item>\n");
+    URL url = write("bundle.xml", "<!DOCTYPE Product_Bundle [<!ENTITY x SYSTEM \"entity.ent\">]>\n"
+        + "<Product_Bundle xmlns=\"http://pds.nasa.gov/pds4/pds/v1\">&x;</Product_Bundle>");
+    ProblemContainer problems = new ProblemContainer();
+    List<Target> targets = new ArrayList<>(List.of(new Target(url, false)));
+
+    TargetExaminer.removeNonLabels(targets, problems);
+
+    assertTrue(targets.isEmpty());
+    assertEquals(1, problems.getProblemCount());
+    ValidationProblem problem = problems.getProblems().get(0);
+    assertEquals(ExceptionType.ERROR, problem.getProblem().getSeverity());
+    assertTrue(problem.getMessage().contains("(source: " + entity.toExternalForm() + ")"));
+    assertEquals(2, problem.getLineNumber());
+    assertEquals(12, problem.getColumnNumber());
+  }
+
+  @Test
   void keepsWellFormedLabels() throws Exception {
     URL url = write("label.xml", "<Product_Bundle xmlns=\"http://pds.nasa.gov/pds4/pds/v1\">"
         + "<logical_identifier>example</logical_identifier></Product_Bundle>");
