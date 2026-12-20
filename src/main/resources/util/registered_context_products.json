@@ -27814,18 +27814,6 @@
           },
           {
                "name": [
-                    "Mars Express Orbiter Analyzer of Space Plasma and Energetic Atoms (3rd Version)",
-                    "ANALYZER OF SPACE PLASMA AND ENERGETIC ATOMS (3RD VERSION) for MEX",
-                    "urn:nasa:pds:context:instrument:aspera-3.mex",
-                    "ANALYZER OF SPACE PLASMA AND ENERGETIC ATOMS (3RD VERSION)"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:esa:psa:context:instrument:mex.aspera-3::1.2"
-          },
-          {
-               "name": [
                     "urn:nasa:pds:context:instrument:hrsc.mex",
                     "Mars Express Orbiter High Resolution Stereo Camera",
                     "HIGH RESOLUTION STEREO CAMERA",
@@ -27859,18 +27847,6 @@
                     "N/A"
                ],
                "lidvid": "urn:esa:psa:context:instrument:mex.mrs::1.2"
-          },
-          {
-               "name": [
-                    "urn:nasa:pds:context:instrument:omega.mex",
-                    "OBSERVATOIRE MINERALOGIE, EAU, GLACES, ACTIVITE for MEX",
-                    "Mars Express Orbiter Observatoire Mineralogie, Eau, Glaces, Activite",
-                    "OBSERVATOIRE MINERALOGIE, EAU, GLACES, ACTIVITE"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:esa:psa:context:instrument:mex.omega::1.2"
           },
           {
                "name": [
@@ -28099,18 +28075,6 @@
           },
           {
                "name": [
-                    "urn:nasa:pds:context:instrument:urap.uly",
-                    "UNIFIED RADIO AND PLASMA WAVE EXPERIMENT for ULY",
-                    "UNIFIED RADIO AND PLASMA WAVE EXPERIMENT",
-                    "Unified Radio and Plasma Wave Experiment for ULY"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:esa:psa:context:instrument:uly.urap::1.2"
-          },
-          {
-               "name": [
                     "Vector Helium/Fluxgate Magnetometers for ULY",
                     "VECTOR HELIUM/FLUXGATE MAGNETOMETERS for ULY",
                     "VECTOR HELIUM/FLUXGATE MAGNETOMETERS",
@@ -28123,17 +28087,6 @@
           },
           {
                "name": [
-                    "Analyzer",
-                    "urn:nasa:pds:context:instrument:vex.aspera4-els",
-                    "ANALYZER OF SPACE PLASMA AND ENERGETIC ATOMS (4TH VERSION) Electron Spectrometer"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:esa:psa:context:instrument:vex.aspera4-els::1.2"
-          },
-          {
-               "name": [
                     "Radio Science Subsystem for VEX",
                     "urn:nasa:pds:context:instrument:vex.rss",
                     "RADIO SCIENCE SUBSYSTEM"
@@ -28142,54 +28095,6 @@
                     "N/A"
                ],
                "lidvid": "urn:esa:psa:context:instrument:vex.rss::1.2"
-          },
-          {
-               "name": [
-                    "DCAM3-A (DCAM3 Analog)",
-                    "dcam3-a",
-                    "DCAM3-A",
-                    "DCAM3-A (DCAM3 Analog) onboard DCAM3"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:jaxa:darts:context:instrument:dcam3.dcam3-a::1.3"
-          },
-          {
-               "name": [
-                    "DCAM3-D (DCAM3 Digital)",
-                    "DCAM3-D (DCAM3 Digital) onboard DCAM3",
-                    "dcam3-d",
-                    "DCAM3-D"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:jaxa:darts:context:instrument:dcam3.dcam3-d::1.3"
-          },
-          {
-               "name": [
-                    "CAM-H",
-                    "Small Monitor Camera (CAM-H) for Hayabusa2",
-                    "Small Monitor Camera (CAM-H)"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:jaxa:darts:context:instrument:hyb2.cam-h::1.3"
-          },
-          {
-               "name": [
-                    "LIght Detection And Ranging (LIDAR) for Hayabusa2",
-                    "LIDAR",
-                    "lidar",
-                    "LIght Detection And Ranging (LIDAR)",
-                    "LIght Detection And Ranging for Hayabusa2"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:jaxa:darts:context:instrument:hyb2.lidar::1.3"
           },
           {
                "name": [
@@ -28219,18 +28124,6 @@
           },
           {
                "name": [
-                    "Thermal InfraRed Imager (TIR) for Hayabusa2",
-                    "Thermal InfraRed Imager (TIR)",
-                    "tir",
-                    "TIR"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:jaxa:darts:context:instrument:hyb2.tir::1.3"
-          },
-          {
-               "name": [
                     "MARA",
                     "MASCOT Radiometer MARA instrument",
                     "MASCOT Radiometer (MARA) for the Hayabusa2 MASCOT Lander",
@@ -28240,18 +28133,6 @@
                     "N/A"
                ],
                "lidvid": "urn:jaxa:darts:context:instrument:mascot.mara::1.3"
-          },
-          {
-               "name": [
-                    "MASCOT Camera (MASCAM) for the Hayabusa2 MASCOT Lander",
-                    "MASCOT Camera",
-                    "mascam",
-                    "MASCAM"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:jaxa:darts:context:instrument:mascot.mascam::1.3"
           },
           {
                "name": [
@@ -28276,16 +28157,6 @@
                     "N/A"
                ],
                "lidvid": "urn:jaxa:darts:context:instrument:mascot.mbus::1.3"
-          },
-          {
-               "name": [
-                    "MicrOmega for the Hayabusa2 MASCOT Lander",
-                    "MicrOmega"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:jaxa:darts:context:instrument:mascot.micromega::1.3"
           },
           {
                "name": [
@@ -28554,17 +28425,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:ase.phx::1.2"
-          },
-          {
-               "name": [
-                    "ATMOSPHERIC STRUCTURE INSTRUMENT / METEOROLOGY PACKAGE",
-                    "Atmospheric Structure Instrument/Meteorology Package for Mars Pathfinder Lander",
-                    "ATMOSPHERIC STRUCTURE INSTRUMENT / METEOROLOGY PACKAGE for MPFL"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:asimet.mpfl::1.2"
           },
           {
                "name": [
@@ -29037,39 +28897,6 @@
           },
           {
                "name": [
-                    "Mars Reconnaissance Orbiter Compact Reconnaissance Imaging Spectrometer for Mars",
-                    "COMPACT RECONNAISSANCE IMAGING SPECTROMETER FOR MARS",
-                    "COMPACT RECONNAISSANCE IMAGING SPECTROMETER FOR MARS for MRO"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:crism.mro::1.2"
-          },
-          {
-               "name": [
-                    "COSMIC RAY TELESCOPE",
-                    "COSMIC RAY TELESCOPE for P10",
-                    "Cosmic Ray Telescope for P10"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:crt.p10::1.2"
-          },
-          {
-               "name": [
-                    "COSMIC RAY TELESCOPE",
-                    "COSMIC RAY TELESCOPE for P11",
-                    "Cosmic Ray Telescope for P11"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:crt.p11::1.2"
-          },
-          {
-               "name": [
                     "CONTEXT CAMERA",
                     "Mars Reconnaissance Orbiter Context Camera",
                     "CONTEXT CAMERA for MRO"
@@ -29372,18 +29199,6 @@
           },
           {
                "name": [
-                    "Near Infrared Mapping Spectrometer for GO",
-                    "urn:nasa:pds:context:instrument:nims.go",
-                    "NEAR INFRARED MAPPING SPECTROMETER for GO",
-                    "NEAR INFRARED MAPPING SPECTROMETER"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:go.nims::1.2"
-          },
-          {
-               "name": [
                     "Plasma Science Experiment for GO",
                     "PLASMA SCIENCE EXPERIMENT for GO",
                     "urn:nasa:pds:context:instrument:pls.go",
@@ -29405,18 +29220,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:go.ppr::1.2"
-          },
-          {
-               "name": [
-                    "PLASMA WAVE RECEIVER for GO",
-                    "urn:nasa:pds:context:instrument:pws.go",
-                    "PLASMA WAVE RECEIVER",
-                    "Plasma Wave Receiver for GO"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:go.pws::1.3"
           },
           {
                "name": [
@@ -29528,18 +29331,6 @@
           },
           {
                "name": [
-                    "Lightning and Radio Emission Detector for Galileo Probe",
-                    "urn:nasa:pds:context:instrument:lrd.gp",
-                    "LIGHTNING AND RADIO EMISSION DETECTOR for GP",
-                    "LIGHTNING AND RADIO EMISSION DETECTOR"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:gp.lrd::1.3"
-          },
-          {
-               "name": [
                     "GALILEO PROBE NEPHELOMETER for GP",
                     "Nephelometer for Galileo Probe",
                     "urn:nasa:pds:context:instrument:nep.gp",
@@ -29598,28 +29389,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:grs.mess::1.3"
-          },
-          {
-               "name": [
-                    "Geiger Tube Telescope for P10",
-                    "GEIGER TUBE TELESCOPE for P10",
-                    "GEIGER TUBE TELESCOPE"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:gtt.p10::1.2"
-          },
-          {
-               "name": [
-                    "Geiger Tube Telescope for P11",
-                    "GEIGER TUBE TELESCOPE for P11",
-                    "GEIGER TUBE TELESCOPE"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:gtt.p11::1.2"
           },
           {
                "name": [
@@ -29695,18 +29464,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:hofmeister.da_3_02_ir_spec::1.2"
-          },
-          {
-               "name": [
-                    "Heat Flow and Physical Properties Package",
-                    "InSight Heat Flow and Physical Properties Package",
-                    "InSight Mars Lander Heat Flow and Physical Properties Package",
-                    "HP3"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:hp3.insight::1.2"
           },
           {
                "name": [
@@ -29794,28 +29551,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:hst.hstacs::1.2"
-          },
-          {
-               "name": [
-                    "NICMOS",
-                    "HST Near Infrared Camera and Multi-Object Spectrometer",
-                    "Near Infrared Camera and Multi-Object Spectrometer"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:hst.nicmos::1.2"
-          },
-          {
-               "name": [
-                    "HST Space Telescope Imaging Spectrograph",
-                    "STIS",
-                    "Space Telescope Imaging Spectrograph"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:hst.stis::1.2"
           },
           {
                "name": [
@@ -29939,17 +29674,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:inms.co::1.2"
-          },
-          {
-               "name": [
-                    "IMAGING PHOTOPOLARIMETER for P10",
-                    "IMAGING PHOTOPOLARIMETER",
-                    "Imaging Photopolarimeter for P10"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:ipp.p10::1.2"
           },
           {
                "name": [
@@ -30269,16 +29993,6 @@
           },
           {
                "name": [
-                    "LPW",
-                    "Langmuir Probe and Waves Instrument"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:lpw.maven::1.2"
-          },
-          {
-               "name": [
                     "LABELED RELEASE for VL1",
                     "LABELED RELEASE",
                     "Viking Lander 1 Spacecraft Labeled Release"
@@ -30301,18 +30015,6 @@
           },
           {
                "name": [
-                    "COSMIC RAY TELESCOPE FOR THE EFFECTS OF RADIATION for LRO",
-                    "COSMIC RAY TELESCOPE FOR THE EFFECTS OF RADIATION",
-                    "Lunar Reconnaissance Orbiter Cosmic Ray Telescope for the Effects of Radiation",
-                    "urn:nasa:pds:context:instrument:crat.lro"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:lro.crat::1.2"
-          },
-          {
-               "name": [
                     "DIVINER LUNAR RADIOMETER EXPERIMENT for LRO",
                     "urn:nasa:pds:context:instrument:dlre.lro",
                     "DIVINER LUNAR RADIOMETER EXPERIMENT",
@@ -30322,18 +30024,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:lro.dlre::1.2"
-          },
-          {
-               "name": [
-                    "urn:nasa:pds:context:instrument:lamp.lro",
-                    "Lunar Reconnaissance Orbiter Lyman Alpha Mapping Project",
-                    "LYMAN ALPHA MAPPING PROJECT for LRO",
-                    "LYMAN ALPHA MAPPING PROJECT"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:lro.lamp::1.2"
           },
           {
                "name": [
@@ -30370,18 +30060,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:lro.lroc::1.2"
-          },
-          {
-               "name": [
-                    "Lunar Reconnaissance Orbiter Mini-RF",
-                    "urn:nasa:pds:context:instrument:mrflro.lro",
-                    "MINI-RF LRO for LRO",
-                    "MINI-RF LRO"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:lro.mrflro::1.2"
           },
           {
                "name": [
@@ -30464,17 +30142,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:lt.hvm3::1.2"
-          },
-          {
-               "name": [
-                    "Lunar Trailblazer Spacecraft Lunar Thermal Mapper",
-                    "LTM",
-                    "LUNAR THERMAL MAPPER"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:lt.ltm::1.2"
           },
           {
                "name": [
@@ -30583,25 +30250,6 @@
           },
           {
                "name": [
-                    "Entry, Descent, and Landing Camera Suite (EDL)",
-                    "Mars 2020 Entry Descent Landing Imager",
-                    "Parachute Uplook Camera B",
-                    "Parachute Uplook Camera C",
-                    "Mars 2020 Entry, Descent, and Landing Camera Suite (EDL)",
-                    "Parachute Uplook Camera A",
-                    "Rover Uplook Camera",
-                    "Mars 2020 Perseverance Rover Entry, Descent, and Landing Camera Suite",
-                    "EDL",
-                    "Descent Stage Downlook Camera",
-                    "Rover Downlook Camera"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:mars2020.edlcam::1.3"
-          },
-          {
-               "name": [
                     "Mars 2020 Helicopter Imaging Suite (Helicam)",
                     "Helicam",
                     "Helicopter Navigation Camera",
@@ -30668,73 +30316,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:mars2020.moxie::1.3"
-          },
-          {
-               "name": [
-                    "Planetary Instrument for X-ray Lithochemistry (PIXL)",
-                    "Pixl Spectrometer",
-                    "Mars 2020 Planetary Instrument for X-ray Lithochemistry (PIXL)",
-                    "PIXL",
-                    "Mars 2020 Pixl Micro-context Camera",
-                    "Mars 2020 Perseverance Rover Planetary Instrument for X-ray Lithochemistry"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:mars2020.pixl::1.3"
-          },
-          {
-               "name": [
-                    "RIMFAX",
-                    "Mars 2020 Radar Imager for Mars Subsurface Experiment (RIMFAX)",
-                    "Radar Imager For Mars' Subsurface Exploration",
-                    "Radar Imager for Mars Subsurface Experiment (RIMFAX)",
-                    "Mars 2020 Perseverance Rover Radar Imager for Mars Subsurface Experiment"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:mars2020.rimfax::1.3"
-          },
-          {
-               "name": [
-                    "Mars 2020 Perseverance Rover",
-                    "Perseverance"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:mars2020.rover::1.2"
-          },
-          {
-               "name": [
-                    "Sherloc-watson Imager",
-                    "Mars 2020 Scanning Habitable Environments with Raman and Luminescence for Organics and Chemicals (SHERLOC)",
-                    "Mars 2020 Perseverance Rover Scanning Habitable Environments with Raman and Luminescence for Organics and Chemicals",
-                    "Scanning Habitable Environments with Raman and Luminescence for Organics and Chemicals (SHERLOC)",
-                    "Sherloc Autofocus And Context Imager",
-                    "Mars 2020 Sherloc Imager",
-                    "Sherloc Deep Uv Resonance Raman And Flourescence Spectrometer",
-                    "SHERLOC"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:mars2020.sherloc::1.3"
-          },
-          {
-               "name": [
-                    "Mars 2020 Perseverance Rover Spectrometer and Micro-Imager Suite",
-                    "Mars 2020 Spectrometer and Micro-Imager Suite (SuperCam)",
-                    "SuperCam",
-                    "Super Camera Remote Micro Imager",
-                    "Supercam Non-imaging Data",
-                    "Spectrometer and Micro-Imager Suite (SuperCam)"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:mars2020.supercam::1.3"
           },
           {
                "name": [
@@ -30868,17 +30449,6 @@
           },
           {
                "name": [
-                    "Phoenix Lander Microscopy, Electrochemistry, and Conductivity Analyzer Thermal and Electrical Conductivity Probe",
-                    "MECA THERMAL AND ELECTRICAL CONDUCTIVITY PROBE for PHX",
-                    "MECA THERMAL AND ELECTRICAL CONDUCTIVITY PROBE"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:meca_tecp.phx::1.2"
-          },
-          {
-               "name": [
                     "MECA WET CHEMISTRY LABORATORY",
                     "Phoenix Lander Microscopy, Electrochemistry, and Conductivity Analyzer Wet Chemistry Laboratory",
                     "MECA WET CHEMISTRY LABORATORY for PHX"
@@ -30959,18 +30529,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:metriccam.a17c::1.2"
-          },
-          {
-               "name": [
-                    "Magellan Spacecraft Radar System",
-                    "RADAR SYSTEM",
-                    "urn:nasa:pds:context:instrument:rdrs.mgn",
-                    "RADAR SYSTEM for MGN"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:mgn.rdrs::1.2"
           },
           {
                "name": [
@@ -31096,17 +30654,6 @@
           },
           {
                "name": [
-                    "MIMI Ion Neutral Camera",
-                    "MIMI Ion Neutral Camera for Cassini Orbiter",
-                    "MIMI INCA"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:mimi-inca.co::1.2"
-          },
-          {
-               "name": [
                     "MIMI LEMMS",
                     "MIMI Low Energy Magnetospheric Measurement Sensor for Cassini Orbiter",
                     "MIMI Charge/Energy Mass Spectrometer"
@@ -31115,16 +30662,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:mimi-lemms.co::1.2"
-          },
-          {
-               "name": [
-                    "Magnetospheric Imaging Instrument for CO",
-                    "MAGNETOSPHERIC IMAGING INSTRUMENT"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:mimi.co::1.3"
           },
           {
                "name": [
@@ -32055,18 +31592,6 @@
           },
           {
                "name": [
-                    "ELECTRIC FIELD DETECTOR (OEFD) for PIONEER VENUS",
-                    "PLASMA WAVE ANALYZER",
-                    "Electric Field Detector (OEFD) for Pioneer Venus",
-                    "PLASMA WAVE ANALYZER for PVO"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:pvo.oefd::2.2"
-          },
-          {
-               "name": [
                     "ELECTRON TEMPERATURE PROBE",
                     "ELECTRON TEMPERATURE PROBE for PVO",
                     "Electron Temperature Probe (OETP) for Pioneer Venus",
@@ -32348,27 +31873,6 @@
           },
           {
                "name": [
-                    "Mars Science Laboratory Curiosity Rover",
-                    "Curiosity"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:rover.msl::1.1"
-          },
-          {
-               "name": [
-                    "RADIO AND PLASMA WAVE SCIENCE for CO",
-                    "Radio and Plasma Wave Science for CO",
-                    "RADIO AND PLASMA WAVE SCIENCE"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:rpws.co::1.3"
-          },
-          {
-               "name": [
                     "Radio Science Instrument for MAVEN",
                     "Radio Science Instrument"
                ],
@@ -32411,17 +31915,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:rss.mess::1.3"
-          },
-          {
-               "name": [
-                    "RADIO SCIENCE SUBSYSTEM for MPFL",
-                    "Radio Science Subsystem for MPFL",
-                    "RADIO SCIENCE SUBSYSTEM"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:rss.mpfl::1.2"
           },
           {
                "name": [
@@ -32731,28 +32224,6 @@
           },
           {
                "name": [
-                    "Trapped Radiation Detector for P10",
-                    "TRAPPED RADIATION DETECTOR for P10",
-                    "TRAPPED RADIATION DETECTOR"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:trd.p10::1.2"
-          },
-          {
-               "name": [
-                    "TRAPPED RADIATION DETECTOR",
-                    "TRAPPED RADIATION DETECTOR for P11",
-                    "Trapped Radiation Detector for P11"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:trd.p11::1.2"
-          },
-          {
-               "name": [
                     "TELLTALE",
                     "Phoenix Lander Telltale",
                     "TELLTALE for PHX"
@@ -32888,18 +32359,6 @@
           },
           {
                "name": [
-                    "urn:nasa:pds:context:instrument:roe.v15",
-                    "RADIO OCCULTATION EXPERIMENT",
-                    "RADIO OCCULTATION EXPERIMENT for V15",
-                    "Radio Occultation Experiment for V15"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:v15.roe::1.2"
-          },
-          {
-               "name": [
                     "KS-18-6V",
                     "Venera 16 Energetic Particles, MSU-TASPD",
                     "Energetic Particles, MSU-TASPD, for Venera 16"
@@ -32908,18 +32367,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:v16.ep::1.1"
-          },
-          {
-               "name": [
-                    "RADIO OCCULTATION EXPERIMENT",
-                    "RADIO OCCULTATION EXPERIMENT for V16",
-                    "Radio Occultation Experiment for V16",
-                    "urn:nasa:pds:context:instrument:roe.v16"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:v16.roe::1.2"
           },
           {
                "name": [
@@ -33037,17 +32484,6 @@
           },
           {
                "name": [
-                    "Cosmic Ray Subsystem for VG1",
-                    "urn:nasa:pds:context:instrument:crs.vg1",
-                    "COSMIC RAY SUBSYSTEM"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:vg1.crs::1.2"
-          },
-          {
-               "name": [
                     "Voyager 1 Engineering",
                     "Voyager 1 Spacecraft Sensors"
                ],
@@ -33136,17 +32572,6 @@
           },
           {
                "name": [
-                    "urn:nasa:pds:context:instrument:pws.vg1",
-                    "Plasma Wave Receiver for VG1",
-                    "PLASMA WAVE RECEIVER"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:vg1.pws::1.2"
-          },
-          {
-               "name": [
                     "Radio Science Subsystem for Voyager 1",
                     "Radio Science Subsystem",
                     "urn:nasa:pds:context:instrument:rss-vg1s.vg1",
@@ -33169,17 +32594,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:vg1.uvs::1.2"
-          },
-          {
-               "name": [
-                    "Cosmic Ray Subsystem for VG2",
-                    "urn:nasa:pds:context:instrument:crs.vg2",
-                    "COSMIC RAY SUBSYSTEM"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:vg2.crs::1.2"
           },
           {
                "name": [
@@ -33260,17 +32674,6 @@
           },
           {
                "name": [
-                    "PHOTOPOLARIMETER SUBSYSTEM",
-                    "urn:nasa:pds:context:instrument:pps.vg2",
-                    "Photopolarimeter Subsystem for VG2"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:vg2.pps::1.2"
-          },
-          {
-               "name": [
                     "Planetary Radio Astronomy Receiver for VG2",
                     "urn:nasa:pds:context:instrument:pra.vg2",
                     "PLANETARY RADIO ASTRONOMY RECEIVER"
@@ -33279,17 +32682,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:vg2.pra::1.2"
-          },
-          {
-               "name": [
-                    "urn:nasa:pds:context:instrument:pws.vg2",
-                    "Plasma Wave Receiver for VG2",
-                    "PLASMA WAVE RECEIVER"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:vg2.pws::1.2"
           },
           {
                "name": [
@@ -33414,28 +32806,6 @@
           },
           {
                "name": [
-                    "Waves Radio Astronomy Instrument for Juno",
-                    "Waves",
-                    "MAGNETOMETER for JNO"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:waves.jno::1.3"
-          },
-          {
-               "name": [
-                    "Mars Pathfinder IMP Windsock for MPFL",
-                    "MARS PATHFINDER IMP WINDSOCKS for MPFL",
-                    "MARS PATHFINDER IMP WINDSOCKS"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:windsock.mpfl::1.2"
-          },
-          {
-               "name": [
                     "Apollo 15 XRFS",
                     "Apollo 15 Command and Service Module X-Ray Fluorescence Spectrometer",
                     "A15 XRFS",
@@ -33527,36 +32897,6 @@
                     "Mission"
                ],
                "lidvid": "urn:isro:isda:context:investigation:mission.ch1::1.0"
-          },
-          {
-               "name": [
-                    "MOON MINERALOGY MAPPER for CH1-ORB",
-                    "Moon Mineralogy Mapper",
-                    "M3",
-                    "urn:nasa:pds:context:instrument:m3.ch1-orb",
-                    "MOON MINERALOGY MAPPER",
-                    "M-cubed",
-                    "Chandrayaan-1 Orbiter Moon Mineralogy Mapper"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:ch1_cho.m3::1.0"
-          },
-          {
-               "name": [
-                    "Mini-RF",
-                    "MINI-RF FORERUNNER for CH1-ORB",
-                    "MINI-RF FORERUNNER",
-                    "urn:nasa:pds:context:instrument:mrffr.ch1-orb",
-                    "Mini-SAR",
-                    "Chandrayaan-1 Orbiter Mini-RF Forerunner",
-                    "Miniature Synthetic Aperture Radar"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:ch1_cho.mrffr::1.0"
           },
           {
                "name": [
@@ -34935,15 +34275,6 @@
           },
           {
                "name": [
-                    "Agile Imager"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:apache_point.arc3m5.agile::1.4"
-          },
-          {
-               "name": [
                     "SDSS Photometric Camera"
                ],
                "type": [
@@ -35083,16 +34414,6 @@
           },
           {
                "name": [
-                    "SOAR-GHTS",
-                    "urn:nasa:pds:context:instrument:ctio.soar4m1.ghts"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:ctio-cerro_tololo.soar_4m1.ghts::1.4"
-          },
-          {
-               "name": [
                     "SOAR Imager (SOI)"
                ],
                "type": [
@@ -35108,15 +34429,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:ctio-cerro_tololo.victorblanco_4m0.decam::1.4"
-          },
-          {
-               "name": [
-                    "NASA Deep Space Network Radio Science"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:dsn.rss::1.4"
           },
           {
                "name": [
@@ -35194,16 +34506,6 @@
           },
           {
                "name": [
-                    "ESO Faint Object Spectrograph and Camera 2",
-                    "urn:nasa:pds:context:instrument:eso.ntt.efosc2"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:eso-la_silla.ntt.efosc2::1.4"
-          },
-          {
-               "name": [
                     "Eso Multimode Instrument",
                     "urn:nasa:pds:context:instrument:eso.ntt.eso_multi"
                ],
@@ -35224,16 +34526,6 @@
           },
           {
                "name": [
-                    "urn:nasa:pds:context:instrument:eso.ntt.sofi",
-                    "SOFI (Son OF Isaac)"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:eso-la_silla.ntt.sofi::1.4"
-          },
-          {
-               "name": [
                     "VISIR",
                     "VLT Imager and Spectrometer for mid-Infrared (VISIR)"
                ],
@@ -35241,15 +34533,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:eso-paranal.vlt_8m2.visir::1.4"
-          },
-          {
-               "name": [
-                    "ESO VLT Focal Reducer and Spectrograph #1 (FORS1)"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:eso-paranal.vlt_kueyen_8m2_ut2.forsi::1.4"
           },
           {
                "name": [
@@ -35280,15 +34563,6 @@
           },
           {
                "name": [
-                    "Gemini Multi-Object Spectrograph - South (GMOS-S)"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:gemini-south.8m1.gmos-s::1.4"
-          },
-          {
-               "name": [
                     "T-ReCS",
                     "Thermal-Region Camera Spectrograph (T-ReCS)"
                ],
@@ -35296,15 +34570,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:gemini-south.8m1.t-recs::1.4"
-          },
-          {
-               "name": [
-                    "Gemini Multi-Object Spectrograph - North (GMOS-N)"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:gemini_north-maunakea.8m1.gmos_n::1.4"
           },
           {
                "name": [
@@ -35368,16 +34633,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:imperial_college-hydraulics.bagnold_wt::1.3"
-          },
-          {
-               "name": [
-                    "Circularly Variable Filter",
-                    "urn:nasa:pds:context:instrument:irtf.3m0.cvf"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:irtf-maunakea.3m2.cvf::1.3"
           },
           {
                "name": [
@@ -35486,24 +34741,6 @@
           },
           {
                "name": [
-                    "Keck I Long Wavelength Spectrograph (IR)"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:keck.10m_keck1.lws_ir::1.3"
-          },
-          {
-               "name": [
-                    "Keck Echelle Spectrograph and Imager"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:keck.10m_keck2.echelle::1.3"
-          },
-          {
-               "name": [
                     "Vacuum Spectrograph",
                     "KPNO McMath-Pierce Solar Main Telescope (1.61m) Vacuum Spectrograph"
                ],
@@ -35556,15 +34793,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:kuleuven-leg.logie_wt::1.3"
-          },
-          {
-               "name": [
-                    "Inamori Magellan Areal Camera and Spectrograh (IMACS)"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:las_campanas.magellan_baade_6m5.imacs::1.3"
           },
           {
                "name": [
@@ -35741,16 +34969,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:magdalena_ridge.mro2m4.photgjon_camera::1.3"
-          },
-          {
-               "name": [
-                    "Supernova Integral Field Spectrograph (SNIFS)",
-                    "urn:nasa:pds:context:instrument:mauna_kea.2m24.snifs"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:maunakea.2m24.snifs::1.3"
           },
           {
                "name": [
@@ -35996,42 +35214,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:no-host.poets::1.2"
-          },
-          {
-               "name": [
-                    "DOLORES (Device Optimized for LOw RESolution)"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:orm.galileo_zeiss3m5.dolores::1.3"
-          },
-          {
-               "name": [
-                    "Near Infrared Camera Spectrometer (NICS)"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:orm.galileo_zeiss3m5.nics::1.3"
-          },
-          {
-               "name": [
-                    "GTC OSIRIS Optical Imager and Spectrograph"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:orm.gtc10m4.osiris::1.3"
-          },
-          {
-               "name": [
-                    "Intermediate Dispersion Spectrograph (IDS)"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:orm.int2m54.ids::1.3"
           },
           {
                "name": [
@@ -36394,15 +35576,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:utsa_kamc.hitachi_sem::1.3"
-          },
-          {
-               "name": [
-                    "Canadian Meteor Orbit Radar (CMOR)"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:uwo_meteor_radar.cmor.cmor_inst::1.3"
           },
           {
                "name": [
@@ -37848,19 +37021,6 @@
           },
           {
                "name": [
-                    "The Energetic Particle Experiment (EPA) for Giotto",
-                    "urn:nasa:pds:context:instrument:epa.gio",
-                    "ENERGETIC PARTICLE EXPERIMENT",
-                    "ENERGETIC PARTICLE EXPERIMENT for GIO",
-                    "Energetic Particle Experiment (EPA) for Giotto"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:esa:psa:context:instrument:gio.epa::1.4"
-          },
-          {
-               "name": [
                     "urn:nasa:pds:context:instrument:gre.gio",
                     "Giotto Radio Science Experiment (GRE)",
                     "GIOTTO RADIOSCIENCE EXPERIMENT for GIO",
@@ -37923,19 +37083,6 @@
                     "N/A"
                ],
                "lidvid": "urn:esa:psa:context:instrument:gio.mag::1.3"
-          },
-          {
-               "name": [
-                    "urn:nasa:pds:context:instrument:ope.gio",
-                    "OPTICAL PROBE EXPERIMENT",
-                    "OPTICAL PROBE EXPERIMENT for GIO",
-                    "The Optical Probe Experiment (OPE) for Giotto",
-                    "Optical Probe Experiment (OPE) for Giotto"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:esa:psa:context:instrument:gio.ope::1.4"
           },
           {
                "name": [
@@ -38027,30 +37174,6 @@
           },
           {
                "name": [
-                    "Cometary Sampling and Composition Experiment (COSAC) for the Rosetta Philae Lander",
-                    "The Cometary Sampling and Composition Experiment (COSAC) for the Rosetta Philae Lander",
-                    "Cometary Sampling and Composition Experiment",
-                    "Cometary Sampling and Composition Experiment for RL"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:esa:psa:context:instrument:rl.cosac::1.3"
-          },
-          {
-               "name": [
-                    "Multi Purpose Suite for Surface and Subsurface Science (MUPUS) for the Rosetta Philae Lander",
-                    "The Multi Purpose Suite for Surface and Subsurface Science (MUPUS) for the Rosetta Philae Lander",
-                    "Multi Purpose Suite for Surface and Subsurface Science for RL",
-                    "Multi Purpose Suite for Surface and Subsurface Science"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:esa:psa:context:instrument:rl.mupus::1.3"
-          },
-          {
-               "name": [
                     "PTOLEMY - Gas Chromatograph Isoptope Ratio Mass Spectrometer for RL",
                     "PTOLEMY - Gas Chromatograph Isoptope Ratio Mass Spectrometer",
                     "Ptolemy Gas Chromatograph Isotope Ratio Mass Spectrometer for the Rosetta Philae Lander",
@@ -38063,18 +37186,6 @@
           },
           {
                "name": [
-                    "Rosetta Lander Imaging System (ROLIS) Descent and Closeup Imager for the Philae",
-                    "ROSETTA Lander Imaginag System - Descent and Closeup Imager",
-                    "The Rosetta Lander Imaging System (ROLIS) Descent and Closeup Imager for the Philae",
-                    "ROSETTA Lander Imaginag System - Descent and Closeup Imager for RL"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:esa:psa:context:instrument:rl.rolis::1.3"
-          },
-          {
-               "name": [
                     "Sampling, Drilling and Distribution (SD2) Subsystem for the Rosetta Philae Lander",
                     "The Sampling, Drilling and Distribution (SD2) Subsystem for the Rosetta Philae Lander",
                     "Sampling, Drilling and Distribution Subsystem",
@@ -38084,18 +37195,6 @@
                     "N/A"
                ],
                "lidvid": "urn:esa:psa:context:instrument:rl.sd2::1.3"
-          },
-          {
-               "name": [
-                    "Surface Electric Sounding and Acoustic Monitoring Experiment for the Rosetta Philae Lander",
-                    "The Surface Electric Sounding and Acoustic Monitoring Experiment for the Rosetta Philae Lander",
-                    "Surface Electric Sounding and Acoustic Monitoring Experiment for RL",
-                    "Surface Electric Sounding and Acoustic Monitoring Experiment"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:esa:psa:context:instrument:rl.sesame::1.3"
           },
           {
                "name": [
@@ -38281,19 +37380,6 @@
           },
           {
                "name": [
-                    "VISIBLE AND INFRARED THERMAL IMAGING SPECTROMETER",
-                    "VISIBLE AND INFRARED THERMAL IMAGING SPECTROMETER for RO",
-                    "Visible Infrared Thermal Imaging Spectrometer (VIRTIS) for the Rosetta Orbiter",
-                    "urn:nasa:pds:context:instrument:virtis.ro",
-                    "The Visible Infrared Thermal Imaging Spectrometer (VIRTIS) for the Rosetta Orbiter"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:esa:psa:context:instrument:ro.virtis::1.3"
-          },
-          {
-               "name": [
                     "urn:nasa:pds:context:instrument:udds.uly",
                     "The Ulysses Dust Detection System (UDDS)",
                     "ULYSSES DUST DETECTION SYSTEM",
@@ -38434,21 +37520,6 @@
           },
           {
                "name": [
-                    "Optical Navigation Camera for Hayabusa2",
-                    "onc",
-                    "ONC",
-                    "Optical Navigation Camera",
-                    "Optical Navigation Camera (ONC)",
-                    "Optical Navigation Camera (ONC) for Hayabusa2",
-                    "The Optical Navigation Camera (ONC) for Hayabusa2"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:jaxa:darts:context:instrument:hyb2.onc::1.4"
-          },
-          {
-               "name": [
                     "The ARC/SSA Astrochemistry Lab",
                     "ARC/SSA Astrochemistry Lab"
                ],
@@ -38495,22 +37566,6 @@
                     "Observatory"
                ],
                "lidvid": "urn:nasa:pds:context:facility:observatory.tortugas_mountain::1.0"
-          },
-          {
-               "name": [
-                    "amica",
-                    "ASTEROID MULTI-BAND IMAGING CAMERA for HAY",
-                    "AMICA",
-                    "The Asteroid Multi-band Imaging Camera (AMICA) for Hayabusa",
-                    "Asteroid Multi-band Imaging Camera for Hayabusa",
-                    "ASTEROID MULTI-BAND IMAGING CAMERA",
-                    "Asteroid Multi-band Imaging Camera (AMICA) for Hayabusa",
-                    "Asteroid Multi-band Imaging Camera"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:amica.hay::2.3"
           },
           {
                "name": [
@@ -38654,18 +37709,6 @@
           },
           {
                "name": [
-                    "The Cosmic Ray System on Pioneer 11",
-                    "CRS",
-                    "Cosmic Ray System on Pioneer 11",
-                    "CRS for P11"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:crs.p11::1.3"
-          },
-          {
-               "name": [
                     "Didymos Reconnaissance and Asteroid Camera for Optical Navigation (DRACO",
                     "Didymos Reconnaissance and Asteroid Camera for Optical Navigation (DRACO) on DART",
                     "DRACO",
@@ -38712,18 +37755,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:dawn.rss::1.4"
-          },
-          {
-               "name": [
-                    "The Visible and Infrared (VIR) Imaging Spectrometer for Dawn",
-                    "VISIBLE AND INFRARED SPECTROMETER for DAWN",
-                    "VISIBLE AND INFRARED SPECTROMETER",
-                    "Visible and Infrared (VIR) Imaging Spectrometer for Dawn"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:dawn.vir::1.3"
           },
           {
                "name": [
@@ -38805,19 +37836,6 @@
           },
           {
                "name": [
-                    "MINIATURE INTEGRATED CAMERA-SPECTROMETER",
-                    "Miniature Integrated Camera Spectrometer (MICAS) for Deep Space 1",
-                    "The Miniature Integrated Camera Spectrometer (MICAS) for Deep Space 1",
-                    "MINIATURE INTEGRATED CAMERA-SPECTROMETER for DS1",
-                    "urn:nasa:pds:context:instrument:micas.ds1"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:ds1.micas::1.3"
-          },
-          {
-               "name": [
                     "PLASMA EXPERIMENT FOR PLANETARY EXPLORATION for DS1",
                     "The Plasma Experiment for Planetary Exploration (PEPE) for Deep Space 1",
                     "PLASMA EXPERIMENT FOR PLANETARY EXPLORATION",
@@ -38828,18 +37846,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:ds1.pepe::1.3"
-          },
-          {
-               "name": [
-                    "GAMMA RAY SPECTROMETER for NEAR",
-                    "GAMMA RAY SPECTROMETER",
-                    "The Gamma Ray Spectrometer (GRS) for NEAR Shoemaker",
-                    "Gamma Ray Spectrometer (GRS) for NEAR Shoemaker"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:grs.near::1.4"
           },
           {
                "name": [
@@ -38965,31 +37971,6 @@
           },
           {
                "name": [
-                    "LISM",
-                    "The Lunar Imager/Spectrometer (LISM)",
-                    "The Lunar Imager/Spectrometer (LISM) on the Kaguya Spacecraft",
-                    "Kaguya Lunar/Imager Spectrometer",
-                    "Lunar Imager/Spectrometer (LISM)"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:kaguya.lism::1.3"
-          },
-          {
-               "name": [
-                    "KRFM-COMBINED RADIOMETER SPECTROPHOTOMETER FOR MARS",
-                    "Combined Radiometer Spectrophotometer for Mars (KRFM) for Phobos 2",
-                    "KRFM-COMBINED RADIOMETER SPECTROPHOTOMETER FOR MARS for PHB2",
-                    "The Combined Radiometer Spectrophotometer for Mars (KRFM) for Phobos 2"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:krfm.phb2::1.3"
-          },
-          {
-               "name": [
                     "TX High Gain Antenna (HGA) for LICIACube",
                     "The Transmitting (TX) High Gain Antenna (HGA) for LICIACube",
                     "Transmitting (TX) High Gain Antenna (HGA) for LICIACube",
@@ -39023,22 +38004,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:liciacube.luke::1.3"
-          },
-          {
-               "name": [
-                    "LIGHT DETECTION AND RANGING INSTRUMENT for HAY",
-                    "LIGHT DETECTION AND RANGING INSTRUMENT",
-                    "LIDAR",
-                    "The Light Detection and Ranging (LIDAR) Instrument for Hayabusa",
-                    "Light Detection and Ranging (LIDAR) Instrument for Hayabusa",
-                    "lidar",
-                    "LIght Detection And Ranging for Hayabusa",
-                    "LIght Detection And Ranging (LIDAR)"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:lidar.hay::2.3"
           },
           {
                "name": [
@@ -39138,31 +38103,6 @@
           },
           {
                "name": [
-                    "The Multi-Spectral Imager (MSI) for the NEAR Shoemaker",
-                    "Multi-Spectral Imager (MSI) for the NEAR Shoemaker",
-                    "MULTI-SPECTRAL IMAGER",
-                    "MULTI-SPECTRAL IMAGER for NEAR"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:msi.near::1.4"
-          },
-          {
-               "name": [
-                    "SPATIAL INFRARED IMAGING TELESCOPE for MSX",
-                    "Spatial Infrared Imaging Telescope (SPIRIT III) for the Midcourse Space Experiment",
-                    "The Spatial Infrared Imaging Telescope (SPIRIT III) for the Midcourse Space Experiment",
-                    "urn:nasa:pds:context:instrument:spirit3.msx",
-                    "SPATIAL INFRARED IMAGING TELESCOPE"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:msx.spirit3::1.3"
-          },
-          {
-               "name": [
                     "Near Earth Asteroid Scout (NEAS) Camera",
                     "The Near Earth Asteroid Scout (NEAS) Camera onboard the NEAScout spacecraft",
                     "NEAS Camera",
@@ -39185,19 +38125,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:nh.alice::1.3"
-          },
-          {
-               "name": [
-                    "The Linear Etalon Imaging Spectral Array (LEISA) for New Horizons",
-                    "Linear Etalon Imaging Spectral Array (LEISA) for New Horizons",
-                    "LINEAR ETALON IMAGING SPECTRAL ARRAY for NH",
-                    "LINEAR ETALON IMAGING SPECTRAL ARRAY",
-                    "urn:nasa:pds:context:instrument:leisa.nh"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:nh.leisa::1.3"
           },
           {
                "name": [
@@ -39377,17 +38304,6 @@
           },
           {
                "name": [
-                    "Psyche Multispectral Imager",
-                    "The Psyche Multispectral Imager aboard the Psyche spacecraft",
-                    "Psyche Multispectral Imager aboard the Psyche spacecraft"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:psyche.imager::1.4"
-          },
-          {
-               "name": [
                     "The Psyche Magnetometer (MAG) aboard the Psyche spacecraft",
                     "Psyche Magnetometer (MAG) aboard the Psyche spacecraft",
                     "Psyche Magnetometer (MAG)"
@@ -39418,18 +38334,6 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:instrument:psyche.rss::1.2"
-          },
-          {
-               "name": [
-                    "RADAR",
-                    "The Cassini Radar (RADAR)",
-                    "RADAR for CO",
-                    "Cassini Radar (RADAR)"
-               ],
-               "type": [
-                    "N/A"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument:radar.co::1.4"
           },
           {
                "name": [
@@ -40239,28 +39143,6 @@
                     "Rover"
                ],
                "lidvid": "urn:nasa:pds:context:instrument_host:spacecraft.mars2020::1.4"
-          },
-          {
-               "name": [
-                    "MARS EXPLORATION ROVER 1",
-                    "Mars Exploration Rover Opportunity",
-                    "The Mars Exploration Rover Opportunity"
-               ],
-               "type": [
-                    "Spacecraft"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument_host:spacecraft.mer1::1.2"
-          },
-          {
-               "name": [
-                    "MARS EXPLORATION ROVER 2",
-                    "Mars Exploration Rover Spirit",
-                    "The Mars Exploration Rover Spirit"
-               ],
-               "type": [
-                    "Spacecraft"
-               ],
-               "lidvid": "urn:nasa:pds:context:instrument_host:spacecraft.mer2::1.2"
           },
           {
                "name": [
@@ -41078,6 +39960,1144 @@
                     "N/A"
                ],
                "lidvid": "urn:nasa:pds:context:telescope:tortugas_mountain.boller-chivens_0m61::1.0"
+          },
+          {
+               "name": [
+                    "The Energetic Particle Experiment (EPA) for Giotto",
+                    "urn:nasa:pds:context:instrument:epa.gio",
+                    "ENERGETIC PARTICLE EXPERIMENT",
+                    "ENERGETIC PARTICLE EXPERIMENT for GIO",
+                    "Energetic Particle Experiment (EPA) for Giotto"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:esa:psa:context:instrument:gio.epa::1.5"
+          },
+          {
+               "name": [
+                    "urn:nasa:pds:context:instrument:ope.gio",
+                    "OPTICAL PROBE EXPERIMENT",
+                    "OPTICAL PROBE EXPERIMENT for GIO",
+                    "The Optical Probe Experiment (OPE) for Giotto",
+                    "Optical Probe Experiment (OPE) for Giotto"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:esa:psa:context:instrument:gio.ope::1.5"
+          },
+          {
+               "name": [
+                    "Mars Express Orbiter Analyzer of Space Plasma and Energetic Atoms (3rd Version)",
+                    "ANALYZER OF SPACE PLASMA AND ENERGETIC ATOMS (3RD VERSION) for MEX",
+                    "urn:nasa:pds:context:instrument:aspera-3.mex",
+                    "ANALYZER OF SPACE PLASMA AND ENERGETIC ATOMS (3RD VERSION)"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:esa:psa:context:instrument:mex.aspera-3::1.3"
+          },
+          {
+               "name": [
+                    "urn:nasa:pds:context:instrument:omega.mex",
+                    "OBSERVATOIRE MINERALOGIE, EAU, GLACES, ACTIVITE for MEX",
+                    "Mars Express Orbiter Observatoire Mineralogie, Eau, Glaces, Activite",
+                    "OBSERVATOIRE MINERALOGIE, EAU, GLACES, ACTIVITE"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:esa:psa:context:instrument:mex.omega::1.3"
+          },
+          {
+               "name": [
+                    "Cometary Sampling and Composition Experiment (COSAC) for the Rosetta Philae Lander",
+                    "The Cometary Sampling and Composition Experiment (COSAC) for the Rosetta Philae Lander",
+                    "Cometary Sampling and Composition Experiment",
+                    "Cometary Sampling and Composition Experiment for RL"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:esa:psa:context:instrument:rl.cosac::1.4"
+          },
+          {
+               "name": [
+                    "Multi Purpose Suite for Surface and Subsurface Science (MUPUS) for the Rosetta Philae Lander",
+                    "The Multi Purpose Suite for Surface and Subsurface Science (MUPUS) for the Rosetta Philae Lander",
+                    "Multi Purpose Suite for Surface and Subsurface Science for RL",
+                    "Multi Purpose Suite for Surface and Subsurface Science"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:esa:psa:context:instrument:rl.mupus::1.4"
+          },
+          {
+               "name": [
+                    "Rosetta Lander Imaging System (ROLIS) Descent and Closeup Imager for the Philae",
+                    "ROSETTA Lander Imaginag System - Descent and Closeup Imager",
+                    "The Rosetta Lander Imaging System (ROLIS) Descent and Closeup Imager for the Philae",
+                    "ROSETTA Lander Imaginag System - Descent and Closeup Imager for RL"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:esa:psa:context:instrument:rl.rolis::1.4"
+          },
+          {
+               "name": [
+                    "Surface Electric Sounding and Acoustic Monitoring Experiment for the Rosetta Philae Lander",
+                    "The Surface Electric Sounding and Acoustic Monitoring Experiment for the Rosetta Philae Lander",
+                    "Surface Electric Sounding and Acoustic Monitoring Experiment for RL",
+                    "Surface Electric Sounding and Acoustic Monitoring Experiment"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:esa:psa:context:instrument:rl.sesame::1.4"
+          },
+          {
+               "name": [
+                    "VISIBLE AND INFRARED THERMAL IMAGING SPECTROMETER",
+                    "VISIBLE AND INFRARED THERMAL IMAGING SPECTROMETER for RO",
+                    "Visible Infrared Thermal Imaging Spectrometer (VIRTIS) for the Rosetta Orbiter",
+                    "urn:nasa:pds:context:instrument:virtis.ro",
+                    "The Visible Infrared Thermal Imaging Spectrometer (VIRTIS) for the Rosetta Orbiter"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:esa:psa:context:instrument:ro.virtis::1.4"
+          },
+          {
+               "name": [
+                    "urn:nasa:pds:context:instrument:urap.uly",
+                    "UNIFIED RADIO AND PLASMA WAVE EXPERIMENT for ULY",
+                    "UNIFIED RADIO AND PLASMA WAVE EXPERIMENT",
+                    "Unified Radio and Plasma Wave Experiment for ULY"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:esa:psa:context:instrument:uly.urap::1.3"
+          },
+          {
+               "name": [
+                    "Analyzer",
+                    "urn:nasa:pds:context:instrument:vex.aspera4-els",
+                    "ANALYZER OF SPACE PLASMA AND ENERGETIC ATOMS (4TH VERSION) Electron Spectrometer"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:esa:psa:context:instrument:vex.aspera4-els::1.3"
+          },
+          {
+               "name": [
+                    "DCAM3-A (DCAM3 Analog)",
+                    "dcam3-a",
+                    "DCAM3-A",
+                    "DCAM3-A (DCAM3 Analog) onboard DCAM3"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:jaxa:darts:context:instrument:dcam3.dcam3-a::1.4"
+          },
+          {
+               "name": [
+                    "DCAM3-D (DCAM3 Digital)",
+                    "DCAM3-D (DCAM3 Digital) onboard DCAM3",
+                    "dcam3-d",
+                    "DCAM3-D"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:jaxa:darts:context:instrument:dcam3.dcam3-d::1.4"
+          },
+          {
+               "name": [
+                    "CAM-H",
+                    "Small Monitor Camera (CAM-H) for Hayabusa2",
+                    "Small Monitor Camera (CAM-H)"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:jaxa:darts:context:instrument:hyb2.cam-h::1.4"
+          },
+          {
+               "name": [
+                    "LIght Detection And Ranging (LIDAR) for Hayabusa2",
+                    "LIDAR",
+                    "lidar",
+                    "LIght Detection And Ranging (LIDAR)",
+                    "LIght Detection And Ranging for Hayabusa2"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:jaxa:darts:context:instrument:hyb2.lidar::1.4"
+          },
+          {
+               "name": [
+                    "Optical Navigation Camera for Hayabusa2",
+                    "onc",
+                    "ONC",
+                    "Optical Navigation Camera",
+                    "Optical Navigation Camera (ONC)",
+                    "Optical Navigation Camera (ONC) for Hayabusa2",
+                    "The Optical Navigation Camera (ONC) for Hayabusa2"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:jaxa:darts:context:instrument:hyb2.onc::1.5"
+          },
+          {
+               "name": [
+                    "Thermal InfraRed Imager (TIR) for Hayabusa2",
+                    "Thermal InfraRed Imager (TIR)",
+                    "tir",
+                    "TIR"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:jaxa:darts:context:instrument:hyb2.tir::1.4"
+          },
+          {
+               "name": [
+                    "MASCOT Camera (MASCAM) for the Hayabusa2 MASCOT Lander",
+                    "MASCOT Camera",
+                    "mascam",
+                    "MASCAM"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:jaxa:darts:context:instrument:mascot.mascam::1.4"
+          },
+          {
+               "name": [
+                    "MicrOmega for the Hayabusa2 MASCOT Lander",
+                    "MicrOmega"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:jaxa:darts:context:instrument:mascot.micromega::1.4"
+          },
+          {
+               "name": [
+                    "amica",
+                    "ASTEROID MULTI-BAND IMAGING CAMERA for HAY",
+                    "AMICA",
+                    "The Asteroid Multi-band Imaging Camera (AMICA) for Hayabusa",
+                    "Asteroid Multi-band Imaging Camera for Hayabusa",
+                    "ASTEROID MULTI-BAND IMAGING CAMERA",
+                    "Asteroid Multi-band Imaging Camera (AMICA) for Hayabusa",
+                    "Asteroid Multi-band Imaging Camera"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:amica.hay::2.4"
+          },
+          {
+               "name": [
+                    "Agile Imager"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:apache_point.arc3m5.agile::1.5"
+          },
+          {
+               "name": [
+                    "ATMOSPHERIC STRUCTURE INSTRUMENT / METEOROLOGY PACKAGE",
+                    "Atmospheric Structure Instrument/Meteorology Package for Mars Pathfinder Lander",
+                    "ATMOSPHERIC STRUCTURE INSTRUMENT / METEOROLOGY PACKAGE for MPFL"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:asimet.mpfl::1.3"
+          },
+          {
+               "name": [
+                    "MOON MINERALOGY MAPPER for CH1-ORB",
+                    "Moon Mineralogy Mapper",
+                    "M3",
+                    "urn:nasa:pds:context:instrument:m3.ch1-orb",
+                    "MOON MINERALOGY MAPPER",
+                    "M-cubed",
+                    "Chandrayaan-1 Orbiter Moon Mineralogy Mapper"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:ch1_cho.m3::1.1"
+          },
+          {
+               "name": [
+                    "Mini-RF",
+                    "MINI-RF FORERUNNER for CH1-ORB",
+                    "MINI-RF FORERUNNER",
+                    "urn:nasa:pds:context:instrument:mrffr.ch1-orb",
+                    "Mini-SAR",
+                    "Chandrayaan-1 Orbiter Mini-RF Forerunner",
+                    "Miniature Synthetic Aperture Radar"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:ch1_cho.mrffr::1.1"
+          },
+          {
+               "name": [
+                    "Mars Reconnaissance Orbiter Compact Reconnaissance Imaging Spectrometer for Mars",
+                    "COMPACT RECONNAISSANCE IMAGING SPECTROMETER FOR MARS",
+                    "COMPACT RECONNAISSANCE IMAGING SPECTROMETER FOR MARS for MRO"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:crism.mro::1.3"
+          },
+          {
+               "name": [
+                    "The Cosmic Ray System on Pioneer 11",
+                    "CRS",
+                    "Cosmic Ray System on Pioneer 11",
+                    "CRS for P11"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:crs.p11::1.4"
+          },
+          {
+               "name": [
+                    "COSMIC RAY TELESCOPE",
+                    "COSMIC RAY TELESCOPE for P10",
+                    "Cosmic Ray Telescope for P10"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:crt.p10::1.3"
+          },
+          {
+               "name": [
+                    "COSMIC RAY TELESCOPE",
+                    "COSMIC RAY TELESCOPE for P11",
+                    "Cosmic Ray Telescope for P11"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:crt.p11::1.3"
+          },
+          {
+               "name": [
+                    "SOAR-GHTS",
+                    "urn:nasa:pds:context:instrument:ctio.soar4m1.ghts"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:ctio-cerro_tololo.soar_4m1.ghts::1.5"
+          },
+          {
+               "name": [
+                    "The Visible and Infrared (VIR) Imaging Spectrometer for Dawn",
+                    "VISIBLE AND INFRARED SPECTROMETER for DAWN",
+                    "VISIBLE AND INFRARED SPECTROMETER",
+                    "Visible and Infrared (VIR) Imaging Spectrometer for Dawn"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:dawn.vir::1.4"
+          },
+          {
+               "name": [
+                    "MINIATURE INTEGRATED CAMERA-SPECTROMETER",
+                    "Miniature Integrated Camera Spectrometer (MICAS) for Deep Space 1",
+                    "The Miniature Integrated Camera Spectrometer (MICAS) for Deep Space 1",
+                    "MINIATURE INTEGRATED CAMERA-SPECTROMETER for DS1",
+                    "urn:nasa:pds:context:instrument:micas.ds1"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:ds1.micas::1.4"
+          },
+          {
+               "name": [
+                    "NASA Deep Space Network Radio Science"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:dsn.rss::1.5"
+          },
+          {
+               "name": [
+                    "ESO Faint Object Spectrograph and Camera 2",
+                    "urn:nasa:pds:context:instrument:eso.ntt.efosc2"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:eso-la_silla.ntt.efosc2::1.5"
+          },
+          {
+               "name": [
+                    "urn:nasa:pds:context:instrument:eso.ntt.sofi",
+                    "SOFI (Son OF Isaac)"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:eso-la_silla.ntt.sofi::1.5"
+          },
+          {
+               "name": [
+                    "ESO VLT Focal Reducer and Spectrograph #1 (FORS1)"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:eso-paranal.vlt_kueyen_8m2_ut2.forsi::1.5"
+          },
+          {
+               "name": [
+                    "Gemini Multi-Object Spectrograph - South (GMOS-S)"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:gemini-south.8m1.gmos-s::1.5"
+          },
+          {
+               "name": [
+                    "Gemini Multi-Object Spectrograph - North (GMOS-N)"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:gemini_north-maunakea.8m1.gmos_n::1.5"
+          },
+          {
+               "name": [
+                    "Near Infrared Mapping Spectrometer for GO",
+                    "urn:nasa:pds:context:instrument:nims.go",
+                    "NEAR INFRARED MAPPING SPECTROMETER for GO",
+                    "NEAR INFRARED MAPPING SPECTROMETER"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:go.nims::1.3"
+          },
+          {
+               "name": [
+                    "PLASMA WAVE RECEIVER for GO",
+                    "urn:nasa:pds:context:instrument:pws.go",
+                    "PLASMA WAVE RECEIVER",
+                    "Plasma Wave Receiver for GO"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:go.pws::1.4"
+          },
+          {
+               "name": [
+                    "Lightning and Radio Emission Detector for Galileo Probe",
+                    "urn:nasa:pds:context:instrument:lrd.gp",
+                    "LIGHTNING AND RADIO EMISSION DETECTOR for GP",
+                    "LIGHTNING AND RADIO EMISSION DETECTOR"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:gp.lrd::1.4"
+          },
+          {
+               "name": [
+                    "GAMMA RAY SPECTROMETER for NEAR",
+                    "GAMMA RAY SPECTROMETER",
+                    "The Gamma Ray Spectrometer (GRS) for NEAR Shoemaker",
+                    "Gamma Ray Spectrometer (GRS) for NEAR Shoemaker"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:grs.near::1.5"
+          },
+          {
+               "name": [
+                    "Geiger Tube Telescope for P10",
+                    "GEIGER TUBE TELESCOPE for P10",
+                    "GEIGER TUBE TELESCOPE"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:gtt.p10::1.3"
+          },
+          {
+               "name": [
+                    "Geiger Tube Telescope for P11",
+                    "GEIGER TUBE TELESCOPE for P11",
+                    "GEIGER TUBE TELESCOPE"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:gtt.p11::1.3"
+          },
+          {
+               "name": [
+                    "Heat Flow and Physical Properties Package",
+                    "InSight Heat Flow and Physical Properties Package",
+                    "InSight Mars Lander Heat Flow and Physical Properties Package",
+                    "HP3"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:hp3.insight::1.3"
+          },
+          {
+               "name": [
+                    "NICMOS",
+                    "HST Near Infrared Camera and Multi-Object Spectrometer",
+                    "Near Infrared Camera and Multi-Object Spectrometer"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:hst.nicmos::1.3"
+          },
+          {
+               "name": [
+                    "HST Space Telescope Imaging Spectrograph",
+                    "STIS",
+                    "Space Telescope Imaging Spectrograph"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:hst.stis::1.3"
+          },
+          {
+               "name": [
+                    "IMAGING PHOTOPOLARIMETER for P10",
+                    "IMAGING PHOTOPOLARIMETER",
+                    "Imaging Photopolarimeter for P10"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:ipp.p10::1.3"
+          },
+          {
+               "name": [
+                    "Circularly Variable Filter",
+                    "urn:nasa:pds:context:instrument:irtf.3m0.cvf"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:irtf-maunakea.3m2.cvf::1.4"
+          },
+          {
+               "name": [
+                    "LISM",
+                    "The Lunar Imager/Spectrometer (LISM)",
+                    "The Lunar Imager/Spectrometer (LISM) on the Kaguya Spacecraft",
+                    "Kaguya Lunar/Imager Spectrometer",
+                    "Lunar Imager/Spectrometer (LISM)"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:kaguya.lism::1.4"
+          },
+          {
+               "name": [
+                    "Keck I Long Wavelength Spectrograph (IR)"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:keck.10m_keck1.lws_ir::1.4"
+          },
+          {
+               "name": [
+                    "Keck Echelle Spectrograph and Imager"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:keck.10m_keck2.echelle::1.4"
+          },
+          {
+               "name": [
+                    "KRFM-COMBINED RADIOMETER SPECTROPHOTOMETER FOR MARS",
+                    "Combined Radiometer Spectrophotometer for Mars (KRFM) for Phobos 2",
+                    "KRFM-COMBINED RADIOMETER SPECTROPHOTOMETER FOR MARS for PHB2",
+                    "The Combined Radiometer Spectrophotometer for Mars (KRFM) for Phobos 2"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:krfm.phb2::1.4"
+          },
+          {
+               "name": [
+                    "Inamori Magellan Areal Camera and Spectrograh (IMACS)"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:las_campanas.magellan_baade_6m5.imacs::1.4"
+          },
+          {
+               "name": [
+                    "LIGHT DETECTION AND RANGING INSTRUMENT for HAY",
+                    "LIGHT DETECTION AND RANGING INSTRUMENT",
+                    "LIDAR",
+                    "The Light Detection and Ranging (LIDAR) Instrument for Hayabusa",
+                    "Light Detection and Ranging (LIDAR) Instrument for Hayabusa",
+                    "lidar",
+                    "LIght Detection And Ranging for Hayabusa",
+                    "LIght Detection And Ranging (LIDAR)"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:lidar.hay::2.4"
+          },
+          {
+               "name": [
+                    "LPW",
+                    "Langmuir Probe and Waves Instrument"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:lpw.maven::1.3"
+          },
+          {
+               "name": [
+                    "COSMIC RAY TELESCOPE FOR THE EFFECTS OF RADIATION for LRO",
+                    "COSMIC RAY TELESCOPE FOR THE EFFECTS OF RADIATION",
+                    "Lunar Reconnaissance Orbiter Cosmic Ray Telescope for the Effects of Radiation",
+                    "urn:nasa:pds:context:instrument:crat.lro"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:lro.crat::1.3"
+          },
+          {
+               "name": [
+                    "urn:nasa:pds:context:instrument:lamp.lro",
+                    "Lunar Reconnaissance Orbiter Lyman Alpha Mapping Project",
+                    "LYMAN ALPHA MAPPING PROJECT for LRO",
+                    "LYMAN ALPHA MAPPING PROJECT"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:lro.lamp::1.3"
+          },
+          {
+               "name": [
+                    "Lunar Reconnaissance Orbiter Mini-RF",
+                    "urn:nasa:pds:context:instrument:mrflro.lro",
+                    "MINI-RF LRO for LRO",
+                    "MINI-RF LRO"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:lro.mrflro::1.3"
+          },
+          {
+               "name": [
+                    "Lunar Trailblazer Spacecraft Lunar Thermal Mapper",
+                    "LTM",
+                    "LUNAR THERMAL MAPPER"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:lt.ltm::1.3"
+          },
+          {
+               "name": [
+                    "Entry, Descent, and Landing Camera Suite (EDL)",
+                    "Mars 2020 Entry Descent Landing Imager",
+                    "Parachute Uplook Camera B",
+                    "Parachute Uplook Camera C",
+                    "Mars 2020 Entry, Descent, and Landing Camera Suite (EDL)",
+                    "Parachute Uplook Camera A",
+                    "Rover Uplook Camera",
+                    "Mars 2020 Perseverance Rover Entry, Descent, and Landing Camera Suite",
+                    "EDL",
+                    "Descent Stage Downlook Camera",
+                    "Rover Downlook Camera"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:mars2020.edlcam::1.4"
+          },
+          {
+               "name": [
+                    "Planetary Instrument for X-ray Lithochemistry (PIXL)",
+                    "Pixl Spectrometer",
+                    "Mars 2020 Planetary Instrument for X-ray Lithochemistry (PIXL)",
+                    "PIXL",
+                    "Mars 2020 Pixl Micro-context Camera",
+                    "Mars 2020 Perseverance Rover Planetary Instrument for X-ray Lithochemistry"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:mars2020.pixl::1.4"
+          },
+          {
+               "name": [
+                    "RIMFAX",
+                    "Mars 2020 Radar Imager for Mars Subsurface Experiment (RIMFAX)",
+                    "Radar Imager For Mars' Subsurface Exploration",
+                    "Radar Imager for Mars Subsurface Experiment (RIMFAX)",
+                    "Mars 2020 Perseverance Rover Radar Imager for Mars Subsurface Experiment"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:mars2020.rimfax::1.4"
+          },
+          {
+               "name": [
+                    "Mars 2020 Perseverance Rover",
+                    "Perseverance"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:mars2020.rover::1.3"
+          },
+          {
+               "name": [
+                    "Sherloc-watson Imager",
+                    "Mars 2020 Scanning Habitable Environments with Raman and Luminescence for Organics and Chemicals (SHERLOC)",
+                    "Mars 2020 Perseverance Rover Scanning Habitable Environments with Raman and Luminescence for Organics and Chemicals",
+                    "Scanning Habitable Environments with Raman and Luminescence for Organics and Chemicals (SHERLOC)",
+                    "Sherloc Autofocus And Context Imager",
+                    "Mars 2020 Sherloc Imager",
+                    "Sherloc Deep Uv Resonance Raman And Flourescence Spectrometer",
+                    "SHERLOC"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:mars2020.sherloc::1.4"
+          },
+          {
+               "name": [
+                    "Mars 2020 Perseverance Rover Spectrometer and Micro-Imager Suite",
+                    "Mars 2020 Spectrometer and Micro-Imager Suite (SuperCam)",
+                    "SuperCam",
+                    "Super Camera Remote Micro Imager",
+                    "Supercam Non-imaging Data",
+                    "Spectrometer and Micro-Imager Suite (SuperCam)"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:mars2020.supercam::1.4"
+          },
+          {
+               "name": [
+                    "Supernova Integral Field Spectrograph (SNIFS)",
+                    "urn:nasa:pds:context:instrument:mauna_kea.2m24.snifs"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:maunakea.2m24.snifs::1.4"
+          },
+          {
+               "name": [
+                    "Phoenix Lander Microscopy, Electrochemistry, and Conductivity Analyzer Thermal and Electrical Conductivity Probe",
+                    "MECA THERMAL AND ELECTRICAL CONDUCTIVITY PROBE for PHX",
+                    "MECA THERMAL AND ELECTRICAL CONDUCTIVITY PROBE"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:meca_tecp.phx::1.3"
+          },
+          {
+               "name": [
+                    "Magellan Spacecraft Radar System",
+                    "RADAR SYSTEM",
+                    "urn:nasa:pds:context:instrument:rdrs.mgn",
+                    "RADAR SYSTEM for MGN"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:mgn.rdrs::1.3"
+          },
+          {
+               "name": [
+                    "MIMI Ion Neutral Camera",
+                    "MIMI Ion Neutral Camera for Cassini Orbiter",
+                    "MIMI INCA"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:mimi-inca.co::1.3"
+          },
+          {
+               "name": [
+                    "Magnetospheric Imaging Instrument for CO",
+                    "MAGNETOSPHERIC IMAGING INSTRUMENT"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:mimi.co::1.4"
+          },
+          {
+               "name": [
+                    "The Multi-Spectral Imager (MSI) for the NEAR Shoemaker",
+                    "Multi-Spectral Imager (MSI) for the NEAR Shoemaker",
+                    "MULTI-SPECTRAL IMAGER",
+                    "MULTI-SPECTRAL IMAGER for NEAR"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:msi.near::1.5"
+          },
+          {
+               "name": [
+                    "SPATIAL INFRARED IMAGING TELESCOPE for MSX",
+                    "Spatial Infrared Imaging Telescope (SPIRIT III) for the Midcourse Space Experiment",
+                    "The Spatial Infrared Imaging Telescope (SPIRIT III) for the Midcourse Space Experiment",
+                    "urn:nasa:pds:context:instrument:spirit3.msx",
+                    "SPATIAL INFRARED IMAGING TELESCOPE"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:msx.spirit3::1.4"
+          },
+          {
+               "name": [
+                    "The Linear Etalon Imaging Spectral Array (LEISA) for New Horizons",
+                    "Linear Etalon Imaging Spectral Array (LEISA) for New Horizons",
+                    "LINEAR ETALON IMAGING SPECTRAL ARRAY for NH",
+                    "LINEAR ETALON IMAGING SPECTRAL ARRAY",
+                    "urn:nasa:pds:context:instrument:leisa.nh"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:nh.leisa::1.4"
+          },
+          {
+               "name": [
+                    "DOLORES (Device Optimized for LOw RESolution)"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:orm.galileo_zeiss3m5.dolores::1.4"
+          },
+          {
+               "name": [
+                    "Near Infrared Camera Spectrometer (NICS)"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:orm.galileo_zeiss3m5.nics::1.4"
+          },
+          {
+               "name": [
+                    "GTC OSIRIS Optical Imager and Spectrograph"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:orm.gtc10m4.osiris::1.4"
+          },
+          {
+               "name": [
+                    "Intermediate Dispersion Spectrograph (IDS)"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:orm.int2m54.ids::1.4"
+          },
+          {
+               "name": [
+                    "Psyche Multispectral Imager",
+                    "The Psyche Multispectral Imager aboard the Psyche spacecraft",
+                    "Psyche Multispectral Imager aboard the Psyche spacecraft"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:psyche.imager::1.5"
+          },
+          {
+               "name": [
+                    "ELECTRIC FIELD DETECTOR (OEFD) for PIONEER VENUS",
+                    "PLASMA WAVE ANALYZER",
+                    "Electric Field Detector (OEFD) for Pioneer Venus",
+                    "PLASMA WAVE ANALYZER for PVO"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:pvo.oefd::2.3"
+          },
+          {
+               "name": [
+                    "RADAR",
+                    "The Cassini Radar (RADAR)",
+                    "RADAR for CO",
+                    "Cassini Radar (RADAR)"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:radar.co::1.5"
+          },
+          {
+               "name": [
+                    "Opportunity",
+                    "Mars Exploration Rover Opportunity"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:rover.mer1::1.0"
+          },
+          {
+               "name": [
+                    "Opportunity",
+                    "Mars Exploration Rover Spirit"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:rover.mer2::1.0"
+          },
+          {
+               "name": [
+                    "Mars Science Laboratory Curiosity Rover",
+                    "Curiosity"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:rover.msl::1.2"
+          },
+          {
+               "name": [
+                    "RADIO AND PLASMA WAVE SCIENCE for CO",
+                    "Radio and Plasma Wave Science for CO",
+                    "RADIO AND PLASMA WAVE SCIENCE"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:rpws.co::1.4"
+          },
+          {
+               "name": [
+                    "RADIO SCIENCE SUBSYSTEM for MPFL",
+                    "Radio Science Subsystem for MPFL",
+                    "RADIO SCIENCE SUBSYSTEM"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:rss.mpfl::1.3"
+          },
+          {
+               "name": [
+                    "Trapped Radiation Detector for P10",
+                    "TRAPPED RADIATION DETECTOR for P10",
+                    "TRAPPED RADIATION DETECTOR"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:trd.p10::1.3"
+          },
+          {
+               "name": [
+                    "TRAPPED RADIATION DETECTOR",
+                    "TRAPPED RADIATION DETECTOR for P11",
+                    "Trapped Radiation Detector for P11"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:trd.p11::1.3"
+          },
+          {
+               "name": [
+                    "Canadian Meteor Orbit Radar (CMOR)"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:uwo_meteor_radar.cmor.cmor_inst::1.4"
+          },
+          {
+               "name": [
+                    "urn:nasa:pds:context:instrument:roe.v15",
+                    "RADIO OCCULTATION EXPERIMENT",
+                    "RADIO OCCULTATION EXPERIMENT for V15",
+                    "Radio Occultation Experiment for V15"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:v15.roe::1.3"
+          },
+          {
+               "name": [
+                    "RADIO OCCULTATION EXPERIMENT",
+                    "RADIO OCCULTATION EXPERIMENT for V16",
+                    "Radio Occultation Experiment for V16",
+                    "urn:nasa:pds:context:instrument:roe.v16"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:v16.roe::1.3"
+          },
+          {
+               "name": [
+                    "Cosmic Ray Subsystem for VG1",
+                    "urn:nasa:pds:context:instrument:crs.vg1",
+                    "COSMIC RAY SUBSYSTEM"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:vg1.crs::1.3"
+          },
+          {
+               "name": [
+                    "urn:nasa:pds:context:instrument:pws.vg1",
+                    "Plasma Wave Receiver for VG1",
+                    "PLASMA WAVE RECEIVER"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:vg1.pws::1.3"
+          },
+          {
+               "name": [
+                    "Cosmic Ray Subsystem for VG2",
+                    "urn:nasa:pds:context:instrument:crs.vg2",
+                    "COSMIC RAY SUBSYSTEM"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:vg2.crs::1.3"
+          },
+          {
+               "name": [
+                    "PHOTOPOLARIMETER SUBSYSTEM",
+                    "urn:nasa:pds:context:instrument:pps.vg2",
+                    "Photopolarimeter Subsystem for VG2"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:vg2.pps::1.3"
+          },
+          {
+               "name": [
+                    "urn:nasa:pds:context:instrument:pws.vg2",
+                    "Plasma Wave Receiver for VG2",
+                    "PLASMA WAVE RECEIVER"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:vg2.pws::1.3"
+          },
+          {
+               "name": [
+                    "Waves Radio Astronomy Instrument for Juno",
+                    "Waves",
+                    "MAGNETOMETER for JNO"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:waves.jno::1.4"
+          },
+          {
+               "name": [
+                    "Mars Pathfinder IMP Windsock for MPFL",
+                    "MARS PATHFINDER IMP WINDSOCKS for MPFL",
+                    "MARS PATHFINDER IMP WINDSOCKS"
+               ],
+               "type": [
+                    "N/A"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument:windsock.mpfl::1.3"
+          },
+          {
+               "name": [
+                    "MARS EXPLORATION ROVER 1",
+                    "Mars Exploration Rover Opportunity",
+                    "The Mars Exploration Rover Opportunity"
+               ],
+               "type": [
+                    "Spacecraft"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument_host:spacecraft.mer1::1.3"
+          },
+          {
+               "name": [
+                    "MARS EXPLORATION ROVER 2",
+                    "Mars Exploration Rover Spirit",
+                    "The Mars Exploration Rover Spirit"
+               ],
+               "type": [
+                    "Spacecraft"
+               ],
+               "lidvid": "urn:nasa:pds:context:instrument_host:spacecraft.mer2::1.3"
           }
      ]
 }
