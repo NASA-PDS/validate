@@ -59,8 +59,10 @@ class TargetExaminerTest {
 
     TargetExaminer.removeNonLabels(targets, problems);
 
-    assertEquals(ExceptionType.ERROR, problems.getProblems().get(0).getProblem().getSeverity());
-    assertTrue(problems.getProblems().get(0).getLineNumber() > 0);
+    ValidationProblem problem = problems.getProblems().get(0);
+    assertEquals(ExceptionType.ERROR, problem.getProblem().getSeverity());
+    assertEquals(ProblemType.BAD_LABEL_FILE_ERROR, problem.getProblem().getType());
+    assertTrue(problem.getMessage().contains("Premature end of file"));
   }
 
   @Test

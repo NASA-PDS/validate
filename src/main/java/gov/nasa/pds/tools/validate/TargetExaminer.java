@@ -171,8 +171,7 @@ public class TargetExaminer {
     } catch (Exception e) {
       String path = url.getPath().toLowerCase(Locale.ROOT);
       if (path.endsWith(".xml") || path.endsWith(".lblx")) {
-        patient.parseError = new ParseFailure(e);
-      }
+        patient.parseError = new ParseFailure(e);      }
       if (!ignoreErrors) {
         LOG.error("Exception encountered in tagMatches:url {},{}", url, e.getMessage());
         e.printStackTrace();
