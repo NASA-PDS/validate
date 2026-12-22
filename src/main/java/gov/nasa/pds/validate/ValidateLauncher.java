@@ -125,6 +125,7 @@ import gov.nasa.pds.validate.report.FullReport;
 import gov.nasa.pds.validate.report.JSONReport;
 import gov.nasa.pds.validate.report.Report;
 import gov.nasa.pds.validate.report.XmlReport;
+import gov.nasa.pds.validate.util.SimilarProblemLimiter;
 import gov.nasa.pds.validate.util.ToolInfo;
 import gov.nasa.pds.validate.util.Utility;
 
@@ -227,6 +228,9 @@ public class ValidateLauncher {
   private long MAX_ERRORS = 100000;
 
   private long maxErrors;
+
+  /** Max warnings/infos of the same type reported per product. 0 means unlimited. */
+  private long maxSimilarWarnings = 0;
 
   private int everyN;
 
@@ -470,6 +474,13 @@ public class ValidateLauncher {
               "Could not parse value '" + o.getValue() + "': " + a.getMessage());
         }
         setMaxErrors(value);
+      } else if (Flag.MAX_SIMILAR_WARNINGS.getLongName().equals(o.getLongOpt())) {
+        try {
+          setMaxSimilarWarnings(Long.parseLong(o.getValue()));
+        } catch (NumberFormatException a) {
+          throw new InvalidOptionException(
+              "Could not parse value '" + o.getValue() + "': " + a.getMessage());
+        }
       } else if (Flag.SPOT_CHECK_DATA.getLongName().equals(o.getLongOpt())) {
         int value = 0;
         try {
@@ -859,6 +870,9 @@ public class ValidateLauncher {
     if (config.containsKey(ConfigKey.MAX_ERRORS)) {
       setMaxErrors(config.getLong(ConfigKey.MAX_ERRORS));
     }
+    if (config.containsKey(ConfigKey.MAX_SIMILAR_WARNINGS)) {
+      setMaxSimilarWarnings(config.getLong(ConfigKey.MAX_SIMILAR_WARNINGS));
+    }
     if (config.containsKey(ConfigKey.EVERY_N)) {
       setEveryN(config.getInt(ConfigKey.EVERY_N));
     }
@@ -1159,6 +1173,10 @@ public class ValidateLauncher {
     this.skipProductValidation = flag;
   }
 
+  public void setMaxSimilarWarnings(long value) {
+    this.maxSimilarWarnings = value;
+  }
+
   public void setMaxErrors(long value) {
     this.maxErrors = value;
   }
@@ -1431,6 +1449,10 @@ public class ValidateLauncher {
           String.valueOf(skipStrictCollectionMembership));
     }
     report.addParameter("maxErrors", "Max Errors", String.valueOf(maxErrors));
+    if (maxSimilarWarnings > 0) {
+      report.addParameter("maxSimilarWarnings", "Max Similar Warnings",
+          String.valueOf(maxSimilarWarnings));
+    }
     report.addParameter("registeredContextsFile", "Registered Contexts File",
         registeredProductsFile.toString());
     if (nonRegisteredProductsFile != null) {
@@ -1518,6 +1540,7 @@ public class ValidateLauncher {
         validator.setTargetRegistrar(new InMemoryRegistrar());
         ValidationMonitor monitor = new ValidationMonitor(target.toString(), severity);
         monitor.setMaxErrors(maxErrors);
+        monitor.setMaxSimilarWarnings(maxSimilarWarnings);
 
         validator.setLastDirectoryFlag(false);
 
@@ -1923,6 +1946,7 @@ public class ValidateLauncher {
     private ExceptionType verbosityLevel;
     private long maxErrors;
     private long numErrors;
+    private SimilarProblemLimiter similarProblemLimiter = new SimilarProblemLimiter(0);
 
     public ValidationMonitor(String rootLocation, ExceptionType severity) {
       this.rootLocation = rootLocation;
@@ -1942,6 +1966,9 @@ public class ValidateLauncher {
           location = problem.getSource();
         }
         addLocation(location);
+        if (similarProblemLimiter.omit(location, problem)) {
+          return;
+        }
         exceptions.get(location).addProblem(problem);
         if (problem.getProblem().getSeverity() == ExceptionType.ERROR
             || problem.getProblem().getSeverity() == ExceptionType.FATAL) {
@@ -1981,6 +2008,7 @@ public class ValidateLauncher {
             "ValidationMonitor:record:location,exceptions.get(location).getProblems().size {},{}",
             location, exceptions.get(location).getProblems().size());
         // It is possible there are no problems.
+        addSuppressionSummaries(location);
         report.record(uri, exceptions.get(location).getProblems());
         exceptions.remove(location);
       } else {
@@ -2000,8 +2028,22 @@ public class ValidateLauncher {
         } catch (URISyntaxException e) {
           // Should not happen - ignore.
         }
+        addSuppressionSummaries(location);
         report.record(uri, exceptions.get(location).getProblems());
       }
+    }
+
+    /**
+     * Adds one entry per problem type for which problems were omitted, giving the omitted count.
+     */
+    private void addSuppressionSummaries(String location) {
+      for (ValidationProblem summary : similarProblemLimiter.drainSummaries(location)) {
+        exceptions.get(location).addProblem(summary);
+      }
+    }
+
+    public void setMaxSimilarWarnings(long value) {
+      this.similarProblemLimiter = new SimilarProblemLimiter(value);
     }
 
     @Override

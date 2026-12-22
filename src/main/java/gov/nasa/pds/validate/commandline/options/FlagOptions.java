@@ -53,6 +53,7 @@ public class FlagOptions {
     options.addOption(new ToolsOption(Flag.CONFIG));
     options.addOption(new ToolsOption(Flag.DISABLE_CONTEXT_MISMATCH_WARNINGS));
     options.addOption(new ToolsOption(Flag.MAX_ERRORS));
+    options.addOption(new ToolsOption(Flag.MAX_SIMILAR_WARNINGS));
     options.addOption(new ToolsOption(Flag.EXTENSION));
     options.addOption(new ToolsOption(Flag.EVERY_N));
     options.addOption(new ToolsOption(Flag.PROGRESS_N));

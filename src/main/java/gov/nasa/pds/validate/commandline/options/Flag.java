@@ -62,6 +62,12 @@ public enum Flag {
       "Specify the max " + "number of errors that the tool will report on before gracefully "
           + "exiting a validation run. Default is 100,000."),
 
+  MAX_SIMILAR_WARNINGS(null, "max-similar-warnings", "value", int.class,
+      "Specify the max number of warnings and infos of the same problem type that will be "
+          + "reported for a single product. Additional ones are omitted and a count of the "
+          + "omitted problems is reported instead. Errors are never omitted. "
+          + "Default is 0, which reports all problems."),
+
   /**
    * Flag to specify the file extension for labels
    */

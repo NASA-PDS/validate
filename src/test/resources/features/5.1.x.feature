@@ -31,5 +31,9 @@ Feature: 5.1.x
 # A command-line catalog takes precedence regardless of the position of the configuration flag.
 | 150 | 2 | "github150" | "--skip-context-validation -t {datasrc}/bundle_catalog_test.xml -c {datasrc}/overridden.conf -C src/test/resources/github150/schema-catalog.xml src/test/resources/github150/schematron-catalog.xml" | "exitCode=0,summary:productValidation:passed=1" |
 | 150 | 3 | "github150" | "--skip-context-validation -t {datasrc}/bundle_catalog_test.xml --catalog src/test/resources/github150/schema-catalog.xml src/test/resources/github150/schematron-catalog.xml --config {datasrc}/overridden.conf" | "exitCode=0,summary:productValidation:passed=1" |
+# github1713: --max-similar-warnings limits repeated warnings of the same type per product and
+# adds a summary entry with the number omitted. Reuses the 6 repeated warnings from github785.
+| 1713 | 1 | "github785" | "--skip-context-validation --max-similar-warnings 2 -t {datasrc}/00038_FGM_RTN.xml" | "summary:totalWarnings=3,summary:messageTypes:warning.table.field_value_out_of_special_constant_min_max_range=3" |
+| 1713 | 2 | "github785" | "--skip-context-validation --max-similar-warnings 10 -t {datasrc}/00038_FGM_RTN.xml" | "summary:totalWarnings=6,summary:messageTypes:warning.table.field_value_out_of_special_constant_min_max_range=6" |
 
 #end
