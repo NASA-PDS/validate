@@ -1,5 +1,6 @@
 package gov.nasa.pds.validate.util;
 
+import java.net.MalformedURLException;
 import java.net.URL;
 import java.util.ArrayList;
 import java.util.EnumMap;
@@ -15,24 +16,24 @@ import gov.nasa.pds.tools.validate.ValidationProblem;
  * Limits how many warnings and infos of the same problem type are reported for one product.
  *
  * <p>
- * Errors, fatal problems and debug diagnostics are never omitted. A limit of zero or less turns the
- * limiting off.
+ * Problems are counted separately for each severity and problem type, because one problem type can
+ * be reported at more than one severity. Errors, fatal problems and debug diagnostics are never
+ * omitted. A limit of zero or less turns the limiting off.
  */
 public class SimilarProblemLimiter {
-  /** Running count of problems of one type, with the first one as a sample. */
+  /** Running count of problems of one severity and type, with the first one as a sample. */
   private static class Tally {
     private final ValidationProblem sample;
-    private final URL label;
     private long count;
 
-    Tally(ValidationProblem sample, URL label) {
+    Tally(ValidationProblem sample) {
       this.sample = sample;
-      this.label = label;
     }
   }
 
   private final long limit;
-  private final Map<String, Map<ProblemType, Tally>> tallies = new HashMap<>();
+  private final Map<String, Map<ExceptionType, Map<ProblemType, Tally>>> tallies =
+      new HashMap<>();
 
   public SimilarProblemLimiter(long limit) {
     this.limit = limit;
@@ -53,42 +54,59 @@ public class SimilarProblemLimiter {
     if (problemSeverity != ExceptionType.WARNING && problemSeverity != ExceptionType.INFO) {
       return false;
     }
-    URL label = problem instanceof ContentProblem ? ((ContentProblem) problem).getLabel() : null;
-    Tally tally = tallies.computeIfAbsent(location, k -> new EnumMap<>(ProblemType.class))
-        .computeIfAbsent(problem.getProblem().getType(), k -> new Tally(problem, label));
+    Tally tally = tallies.computeIfAbsent(location, k -> new EnumMap<>(ExceptionType.class))
+        .computeIfAbsent(problemSeverity, k -> new EnumMap<>(ProblemType.class))
+        .computeIfAbsent(problem.getProblem().getType(), k -> new Tally(problem));
     tally.count++;
     return tally.count > limit;
   }
 
   /**
-   * Returns one summary problem for each problem type that had problems omitted at a location, and
-   * forgets the counts for that location. Each summary is anchored to the product label and gives
-   * the number of omitted problems.
+   * Returns one summary problem for each severity and problem type that had problems omitted at a
+   * location, and forgets the counts for that location. Each summary is anchored to the product
+   * label, or to the product location when the problem does not come from a label's content, and
+   * gives the number of omitted problems.
    *
    * @param location the product to summarize.
    * @return the summary problems, empty if nothing was omitted.
    */
   public List<ValidationProblem> drainSummaries(String location) {
     List<ValidationProblem> summaries = new ArrayList<>();
-    Map<ProblemType, Tally> byType = tallies.remove(location);
-    if (byType == null) {
+    Map<ExceptionType, Map<ProblemType, Tally>> bySeverity = tallies.remove(location);
+    if (bySeverity == null) {
       return summaries;
     }
-    for (Tally tally : byType.values()) {
-      long omitted = tally.count - limit;
-      if (omitted > 0) {
-        String message = omitted + " additional similar "
-            + tally.sample.getProblem().getSeverity().getName().toLowerCase() + "(s) of type "
-            + tally.sample.getProblem().getType().getKey() + " omitted (--max-similar-warnings "
-            + limit + ")";
-        if (tally.label != null) {
-          summaries.add(new ValidationProblem(tally.sample.getProblem(), tally.label, message));
-        } else {
-          summaries.add(
-              new ValidationProblem(tally.sample.getProblem(), tally.sample.getTarget(), message));
+    URL productUrl = toUrl(location);
+    for (Map<ProblemType, Tally> byType : bySeverity.values()) {
+      for (Tally tally : byType.values()) {
+        long omitted = tally.count - limit;
+        if (omitted > 0) {
+          summaries.add(summarize(tally.sample, omitted, productUrl));
         }
       }
     }
     return summaries;
+  }
+
+  private ValidationProblem summarize(ValidationProblem sample, long omitted, URL productUrl) {
+    String message = omitted + " additional similar "
+        + sample.getProblem().getSeverity().getName().toLowerCase() + "(s) of type "
+        + sample.getProblem().getType().getKey() + " omitted (--max-similar-warnings " + limit
+        + ")";
+    if (sample instanceof ContentProblem contentProblem && contentProblem.getLabel() != null) {
+      return new ValidationProblem(sample.getProblem(), contentProblem.getLabel(), message);
+    }
+    if (productUrl != null) {
+      return new ValidationProblem(sample.getProblem(), productUrl, message);
+    }
+    return new ValidationProblem(sample.getProblem(), sample.getTarget(), message);
+  }
+
+  private static URL toUrl(String location) {
+    try {
+      return new URL(location);
+    } catch (MalformedURLException e) {
+      return null;
+    }
   }
 }

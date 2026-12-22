@@ -114,6 +114,40 @@ class SimilarProblemLimiterTest {
   }
 
   @Test
+  void keepsTheSeverityWhenOneProblemTypeIsReportedAtTwoSeverities() {
+    SimilarProblemLimiter limiter = new SimilarProblemLimiter(2);
+
+    for (int i = 0; i < 2; i++) {
+      assertFalse(limiter.omit(LOCATION,
+          problem(ExceptionType.INFO, ProblemType.BAD_LABEL_FILE_WARN, "file:/data/a.tab")));
+    }
+    for (int i = 0; i < 3; i++) {
+      limiter.omit(LOCATION,
+          problem(ExceptionType.WARNING, ProblemType.BAD_LABEL_FILE_WARN, "file:/data/a.tab"));
+    }
+
+    List<ValidationProblem> summaries = limiter.drainSummaries(LOCATION);
+    assertEquals(1, summaries.size());
+    assertEquals(ExceptionType.WARNING, summaries.get(0).getProblem().getSeverity());
+    assertTrue(summaries.get(0).getMessage().contains("1 additional similar warning(s)"));
+  }
+
+  @Test
+  void anchorsProblemsWithoutALabelToTheProductLocation() {
+    SimilarProblemLimiter limiter = new SimilarProblemLimiter(1);
+
+    for (String schema : new String[] {"file:/schemas/a.xsd", "file:/schemas/b.xsd"}) {
+      limiter.omit(LOCATION, new ValidationProblem(
+          new ProblemDefinition(ExceptionType.WARNING, ProblemType.BAD_LABEL_FILE_WARN, "message"),
+          url(schema)));
+    }
+
+    List<ValidationProblem> summaries = limiter.drainSummaries(LOCATION);
+    assertEquals(1, summaries.size());
+    assertEquals(label, summaries.get(0).getTarget().getUrl());
+  }
+
+  @Test
   void doesNothingWhenTheLimitIsZero() {
     SimilarProblemLimiter limiter = new SimilarProblemLimiter(0);
 
