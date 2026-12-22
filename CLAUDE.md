@@ -173,7 +173,7 @@ Alternatively, use `--verbose 1` flag for INFO level output in reports (default 
 - Source/Target: Java 25 (maven-compiler-plugin in pom.xml)
 
 ### Main Dependencies
-- **pds4-jparser** (version 3.2.1) - PDS4 label parsing and validation; **source is at `../pds4-jparser`** — check there first when tracing errors from pds4-jparser classes (e.g. `FieldValueValidator`, `ProblemType`, parser internals)
+- **pds4-jparser** (version 4.1.1) - PDS4 label parsing and validation; **source is at `../pds4-jparser`** — check there first when tracing errors from pds4-jparser classes (e.g. `FieldValueValidator`, `ProblemType`, parser internals)
 - **pds3-product-tools** (version 4.4.2) - PDS3 validation
 - **Saxon-HE** (version 12.9) - XSLT and XPath processing
 - **registry-common** (version 2.3.0) - Registry API integration
