@@ -330,7 +330,8 @@ public class FileReferenceValidationRule extends AbstractValidationRule {
               NodeInfo ancestor = fileAreaObject;
               String fullName = directory.isBlank() ? name : String.join(File.pathSeparator, directory, name);
               while (!isObservational && !fileAreaObject.getRoot().isSameNodeInfo(ancestor)) {
-                ancestor = ancestor.getParent();
+                // Saxon 13 declares getParent() as GNode; a document tree's nodes are NodeInfo.
+                ancestor = (NodeInfo) ancestor.getParent();
                 isObservational |= OBS_DATA_TAGS.contains(ancestor.getLocalPart());
               }
               if (!CrossLabelFileAreaReferenceChecker.add(fullName, target, isObservational)) {
