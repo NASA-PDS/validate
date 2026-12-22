@@ -196,7 +196,7 @@ public class LocationValidator {
           location);
       LOG.debug("validate:rule.getCaption () {} location {}", rule.getCaption(), location);
 
-      ArrayList<Target> ignoreList = new ArrayList<>(); // List of items to be ignored from result
+      List<Target> ignoreList = new ArrayList<>(); // List of items to be ignored from result
                                                         // of
                                                         // crawl() function.
 
@@ -238,7 +238,7 @@ public class LocationValidator {
               url);
           // Build two list of files to ignore so the crawler will only process the latest
           // Bundle and Collection.
-          ArrayList<Target> ignoreBundleList = AggregateManager.buildBundleIgnoreList(url,
+          List<Target> ignoreBundleList = AggregateManager.buildBundleIgnoreList(url,
               this.labelExtension);
           ignoreList.addAll(ignoreBundleList);
           Target latestBundle = AggregateManager.getLatestBundle();
@@ -248,7 +248,7 @@ public class LocationValidator {
           // contains collection and if there is no bundle, then there is no collection
           // information to be gathered.
           if (latestBundle != null) {
-            ArrayList<Target> ignoreCollectionList = AggregateManager.buildCollectionIgnoreList(url,
+            List<Target> ignoreCollectionList = AggregateManager.buildCollectionIgnoreList(url,
                 latestBundle.getUrl(), this.labelExtension, true);
             ignoreList.addAll(ignoreCollectionList);
             LOG.debug("url,ignoreCollectionList {},{}", url, ignoreCollectionList);

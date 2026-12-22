@@ -19,6 +19,7 @@ import java.net.URI;
 import java.net.URL;
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.Collections;
 import java.util.List;
 import org.apache.commons.io.FileUtils;
 import org.slf4j.Logger;
@@ -50,9 +51,10 @@ public class AggregateManager {
   private static final String LIDVID_REFERENCE_TAG = "lidvid_reference";
   private static final String LID_REFERENCE_TAG = "lid_reference";
 
-  private static ArrayList<Target> m_ignoreList = new ArrayList<>();
-  private static String m_location = null;
-  private static Target m_latestBundle = null;
+  private static final Object IGNORE_LIST_LOCK = new Object();
+  private static final List<Target> m_ignoreList = new ArrayList<>();
+  private static volatile String m_location = null;
+  private static volatile Target m_latestBundle = null;
   private static Report m_report = null;
 
   /**
@@ -84,8 +86,10 @@ public class AggregateManager {
   /**
    * Returns the list of files to ignore when crawling.
    */
-  public static ArrayList<Target> getIgnoreList() {
-    return (AggregateManager.m_ignoreList);
+  public static List<Target> getIgnoreList() {
+    synchronized (IGNORE_LIST_LOCK) {
+        return Collections.unmodifiableList(new ArrayList<>(m_ignoreList));
+    }
   }
 
   /**
@@ -379,7 +383,7 @@ public class AggregateManager {
     return (children);
   }
 
-  private static ArrayList<Target> getCollectionFilesWithSameLogicalIdentifier(
+  private static List<Target> getCollectionFilesWithSameLogicalIdentifier(
       List<Target> latestCollectionList, List<Target> otherCollectionList) {
     // Given a list of targets containing collection labels and a list of other
     // collection targets, returns the list of Targets
@@ -475,8 +479,8 @@ public class AggregateManager {
    * @param url the url of where to start looking for files from.
    * @return a list of files that are other than the given url.
    */
-  public static ArrayList<Target> buildBundleIgnoreList(URL url, String labelFileExtension) {
-    ArrayList<Target> ignoreBundleList = new ArrayList<Target>(); // List of items to be removed from result of
+  public static List<Target> buildBundleIgnoreList(URL url, String labelFileExtension) {
+    List<Target> ignoreBundleList = new ArrayList<Target>(); // List of items to be removed from result of
                                                                   // crawl()
                                                                   // function.
     List<Target> latestBundles = AggregateManager.findBundleWithLatestVersion(url, labelFileExtension);
@@ -524,10 +528,10 @@ public class AggregateManager {
    * @param url the url of where to start looking for files from.
    * @return a list of files that are other than the given url.
    */
-  public static ArrayList<Target> buildCollectionIgnoreList(URL url, URL bundleUrl,
+  public static List<Target> buildCollectionIgnoreList(URL url, URL bundleUrl,
       String labelFileExtension, boolean isRootBundle) {
     LOG.debug("buildCollectionIgnoreList:url,bundleUrl {},{}", url, bundleUrl);
-    ArrayList<Target> ignoreCollectionList = new ArrayList<Target>(); // List of items to be removed from
+    List<Target> ignoreCollectionList = new ArrayList<Target>(); // List of items to be removed from
                                                                  // result of crawl()
                                                                  // function.
     List<Target> latestCollections = null;
@@ -587,7 +591,7 @@ public class AggregateManager {
    * @param url the url of where to start looking for files from.
    * @return a list of files that are other than the given url.
    */
-  public static ArrayList<Target> findOtherBundleFiles(URL url, String labelExtension) {
+  public static List<Target> findOtherBundleFiles(URL url, String labelExtension) {
     // Given a url containing the given bundle, crawl parent directory and look for
     // all the other
     // bundle files (which are just .xml/.lblx files).
@@ -675,7 +679,7 @@ public class AggregateManager {
    * @return a list of files that are other than the given urls.
    */
 
-  public static ArrayList<Target> findOtherCollectionFiles(List<Target> targetList,
+  public static List<Target> findOtherCollectionFiles(List<Target> targetList,
       String labelFileExtension) {
     // Given a list of targets containing the collections, crawl parent directory
     // and look for all the other
@@ -790,10 +794,11 @@ public class AggregateManager {
 
     // First, find any other bundle files so they can be eliminated from crawling
     // later.
-    ArrayList<Target> otherBundleFiles =
+    List<Target> otherBundleFiles =
         AggregateManager.findOtherBundleFiles(url, labelFileExtension);
-    AggregateManager.m_ignoreList.addAll(otherBundleFiles);
-
+    synchronized (IGNORE_LIST_LOCK) {
+      m_ignoreList.addAll(otherBundleFiles);
+    }
     // Because this function has knowledge of why a particular file is being ignored
     // while crawling
     // we will log it here.
@@ -842,15 +847,17 @@ public class AggregateManager {
     URL parentURL = null;
     try {
       parentURL = new File(parentToLocation).toURI().toURL();
-      LOG.debug("url,BundleManager.m_ignoreList {},{}", url, AggregateManager.m_ignoreList);
+      List<Target> ignoreListSnapshot = getIgnoreList();
+
+      LOG.debug("url,BundleManager.m_ignoreList {},{}", url, ignoreListSnapshot);
       LOG.debug("url,BundleManager.m_ignoreList.size() {},{}", url,
-          AggregateManager.m_ignoreList.size());
+          ignoreListSnapshot.size());
     } catch (Exception e) {
       LOG.error("Cannot build URL for parentToLocation " + parentToLocation);
       return;
     }
 
-    ArrayList<Target> ignoreCollectionList =
+    List<Target> ignoreCollectionList =
         AggregateManager.buildCollectionIgnoreList(parentURL, url, labelFileExtension, isBundle);
     LOG.debug("post_call:buildCollectionIgnoreList:url {}", url);
 
@@ -860,11 +867,17 @@ public class AggregateManager {
 
     if (ignoreCollectionList != null) {
       // Remove the double reporting loop.
-      AggregateManager.m_ignoreList.addAll(ignoreCollectionList); // Add a list of collection to ignore
+      synchronized (IGNORE_LIST_LOCK) {
+        m_ignoreList.addAll(ignoreCollectionList);
+      } // Add a list of collection to ignore
                                                                // in the
                                                                // crawler.
     }
-    
-    if (AggregateManager.m_ignoreList.contains (myself)) AggregateManager.m_ignoreList.remove (myself);
+
+    synchronized (IGNORE_LIST_LOCK) {
+      if (m_ignoreList.contains(myself)) {
+        m_ignoreList.remove(myself);
+      }
+    }
   }
 }
