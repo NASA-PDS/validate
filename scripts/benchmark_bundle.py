@@ -325,7 +325,11 @@ def generate(outdir, n):
     with open(csv_path, "wb") as f:
         f.write(csv_lines)
     csv_size = len(csv_lines)
-    csv_md5  = hashlib.md5(csv_lines).hexdigest()
+    # The synthetic label's md5_checksum is metadata, not a security check.
+    if sys.version_info >= (3, 9):
+        csv_md5 = hashlib.md5(csv_lines, usedforsecurity=False).hexdigest()
+    else:  # Older Python versions lack the usedforsecurity keyword.
+        csv_md5 = hashlib.md5(csv_lines).hexdigest()
 
     # --- collection label ---
     coll_path = os.path.join(outdir, "collection_benchmark.xml")
