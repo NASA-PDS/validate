@@ -2,11 +2,19 @@
 
 ## [«unknown»](https://github.com/NASA-PDS/validate/tree/«unknown») (2026-12-22)
 
-[Full Changelog](https://github.com/NASA-PDS/validate/compare/v5.0.0...«unknown»)
+[Full Changelog](https://github.com/NASA-PDS/validate/compare/release/5.1.0...«unknown»)
 
 **Requirements:**
 
 - As a PDS data engineer/data provider, I want to reduce the number of similar warnings issued for a single data product [\#1713](https://github.com/NASA-PDS/validate/issues/1713)
+
+**Other closed issues:**
+
+- Update pds4-jparser to 4.1.1 [\#1742](https://github.com/NASA-PDS/validate/issues/1742)
+
+## [release/5.1.0](https://github.com/NASA-PDS/validate/tree/release/5.1.0) (2026-12-22)
+
+[Full Changelog](https://github.com/NASA-PDS/validate/compare/v5.0.0...release/5.1.0)
 
 **Improvements:**
 
