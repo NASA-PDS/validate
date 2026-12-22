@@ -342,13 +342,20 @@
     <dependency>
       <groupId>io.cucumber</groupId>
       <artifactId>cucumber-java</artifactId>
-      <version>7.34.4</version>
+      <version>8.1.0</version>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <!-- Cucumber 8 requires Jackson 3 on the classpath to write its reports -->
+      <groupId>tools.jackson.core</groupId>
+      <artifactId>jackson-databind</artifactId>
+      <version>3.3.0</version>
       <scope>test</scope>
     </dependency>
     <dependency>
       <groupId>io.cucumber</groupId>
       <artifactId>cucumber-junit-platform-engine</artifactId>
-      <version>7.34.3</version>
+      <version>8.1.0</version>
       <scope>test</scope>
     </dependency>
     <dependency>
