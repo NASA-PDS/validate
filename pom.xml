@@ -361,7 +361,7 @@
     <dependency>
       <groupId>gov.nasa.pds</groupId>
       <artifactId>pds4-jparser</artifactId>
-      <version>4.1.0-SNAPSHOT</version>
+      <version>4.1.1</version>
       <scope>compile</scope>
       <exclusions>
     	<exclusion>
