@@ -4,6 +4,11 @@
 
 [Full Changelog](https://github.com/NASA-PDS/validate/compare/v5.0.0...«unknown»)
 
+**Improvements:**
+
+- Refactor: AggregateManager static mutable state and ArrayList return types [\#1620](https://github.com/NASA-PDS/validate/issues/1620)
+- Update software to handle catalog files the same fashion when specified via command-line versus config file [\#150](https://github.com/NASA-PDS/validate/issues/150)
+
 **Defects:**
 
 - Validate install page system requirements do not state Java 25 is required [\#1738](https://github.com/NASA-PDS/validate/issues/1738)
