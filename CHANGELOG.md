@@ -1,20 +1,12 @@
 # Changelog
 
-## [«unknown»](https://github.com/NASA-PDS/validate/tree/«unknown») (2026-12-22)
+## [release/5.1.0](https://github.com/NASA-PDS/validate/tree/release/5.1.0) (2026-12-22)
 
-[Full Changelog](https://github.com/NASA-PDS/validate/compare/release/5.1.0...«unknown»)
+[Full Changelog](https://github.com/NASA-PDS/validate/compare/v5.0.0...release/5.1.0)
 
 **Requirements:**
 
 - As a PDS data engineer/data provider, I want to reduce the number of similar warnings issued for a single data product [\#1713](https://github.com/NASA-PDS/validate/issues/1713)
-
-**Other closed issues:**
-
-- Update pds4-jparser to 4.1.1 [\#1742](https://github.com/NASA-PDS/validate/issues/1742)
-
-## [release/5.1.0](https://github.com/NASA-PDS/validate/tree/release/5.1.0) (2026-12-22)
-
-[Full Changelog](https://github.com/NASA-PDS/validate/compare/v5.0.0...release/5.1.0)
 
 **Improvements:**
 
@@ -31,6 +23,10 @@
 - validate does not exit non-zero when a fatal internal error occurs during validation [\#1691](https://github.com/NASA-PDS/validate/issues/1691) [[s.medium](https://github.com/NASA-PDS/validate/labels/s.medium)]
 - `validate-bundle` gives a negative count of errors [\#1651](https://github.com/NASA-PDS/validate/issues/1651) [[s.medium](https://github.com/NASA-PDS/validate/labels/s.medium)]
 - Bug: HashSetReferenceInfo.getReferences\(\) exposes live mutable ArrayList from shared static state [\#1618](https://github.com/NASA-PDS/validate/issues/1618)
+
+**Other closed issues:**
+
+- Update pds4-jparser to 4.1.1 [\#1742](https://github.com/NASA-PDS/validate/issues/1742)
 
 ## [v5.0.0](https://github.com/NASA-PDS/validate/tree/v5.0.0) (2026-10-02)
 
