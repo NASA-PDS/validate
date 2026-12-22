@@ -105,7 +105,7 @@ public class SimilarProblemLimiter {
   private static URL toUrl(String location) {
     try {
       return new URL(location);
-    } catch (MalformedURLException e) {
+    } catch (MalformedURLException _) {
       return null;
     }
   }
