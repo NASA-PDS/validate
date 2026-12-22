@@ -118,6 +118,11 @@ public class ConfigKey {
   public static final String MAX_ERRORS = "validate.maxErrors";
 
   /**
+   * Property to specify the maximum number of similar warnings reported per product.
+   */
+  public static final String MAX_SIMILAR_WARNINGS = "validate.maxSimilarWarnings";
+
+  /**
    * Property to specify how many lines or records to skip during content validation.
    */
   public static final String EVERY_N = "validate.everyN";

@@ -228,6 +228,9 @@ public class ValidateLauncher {
 
   private long maxErrors;
 
+  /** Max warnings/infos of the same type reported per product. 0 means unlimited. */
+  private long maxSimilarWarnings = 0;
+
   private int everyN;
 
   private boolean contextMismatchAsWarn = true;
@@ -470,6 +473,13 @@ public class ValidateLauncher {
               "Could not parse value '" + o.getValue() + "': " + a.getMessage());
         }
         setMaxErrors(value);
+      } else if (Flag.MAX_SIMILAR_WARNINGS.getLongName().equals(o.getLongOpt())) {
+        try {
+          setMaxSimilarWarnings(Long.parseLong(o.getValue()));
+        } catch (NumberFormatException a) {
+          throw new InvalidOptionException(
+              "Could not parse value '" + o.getValue() + "': " + a.getMessage());
+        }
       } else if (Flag.SPOT_CHECK_DATA.getLongName().equals(o.getLongOpt())) {
         int value = 0;
         try {
@@ -859,6 +869,9 @@ public class ValidateLauncher {
     if (config.containsKey(ConfigKey.MAX_ERRORS)) {
       setMaxErrors(config.getLong(ConfigKey.MAX_ERRORS));
     }
+    if (config.containsKey(ConfigKey.MAX_SIMILAR_WARNINGS)) {
+      setMaxSimilarWarnings(config.getLong(ConfigKey.MAX_SIMILAR_WARNINGS));
+    }
     if (config.containsKey(ConfigKey.EVERY_N)) {
       setEveryN(config.getInt(ConfigKey.EVERY_N));
     }
@@ -1159,6 +1172,10 @@ public class ValidateLauncher {
     this.skipProductValidation = flag;
   }
 
+  public void setMaxSimilarWarnings(long value) {
+    this.maxSimilarWarnings = value;
+  }
+
   public void setMaxErrors(long value) {
     this.maxErrors = value;
   }
@@ -1431,6 +1448,10 @@ public class ValidateLauncher {
           String.valueOf(skipStrictCollectionMembership));
     }
     report.addParameter("maxErrors", "Max Errors", String.valueOf(maxErrors));
+    if (maxSimilarWarnings > 0) {
+      report.addParameter("maxSimilarWarnings", "Max Similar Warnings",
+          String.valueOf(maxSimilarWarnings));
+    }
     report.addParameter("registeredContextsFile", "Registered Contexts File",
         registeredProductsFile.toString());
     if (nonRegisteredProductsFile != null) {
@@ -1518,6 +1539,7 @@ public class ValidateLauncher {
         validator.setTargetRegistrar(new InMemoryRegistrar());
         ValidationMonitor monitor = new ValidationMonitor(target.toString(), severity);
         monitor.setMaxErrors(maxErrors);
+        monitor.setMaxSimilarWarnings(maxSimilarWarnings);
 
         validator.setLastDirectoryFlag(false);
 
@@ -1923,6 +1945,18 @@ public class ValidateLauncher {
     private ExceptionType verbosityLevel;
     private long maxErrors;
     private long numErrors;
+    private long maxSimilarWarnings;
+    private Map<String, Map<ProblemType, SimilarProblems>> similarProblems = new HashMap<>();
+
+    /** Running count of non-error problems of one type, with the first one as a sample. */
+    private class SimilarProblems {
+      private final ValidationProblem sample;
+      private long count;
+
+      SimilarProblems(ValidationProblem sample) {
+        this.sample = sample;
+      }
+    }
 
     public ValidationMonitor(String rootLocation, ExceptionType severity) {
       this.rootLocation = rootLocation;
@@ -1942,6 +1976,9 @@ public class ValidateLauncher {
           location = problem.getSource();
         }
         addLocation(location);
+        if (isSuppressedSimilarWarning(location, problem)) {
+          return;
+        }
         exceptions.get(location).addProblem(problem);
         if (problem.getProblem().getSeverity() == ExceptionType.ERROR
             || problem.getProblem().getSeverity() == ExceptionType.FATAL) {
@@ -1981,6 +2018,7 @@ public class ValidateLauncher {
             "ValidationMonitor:record:location,exceptions.get(location).getProblems().size {},{}",
             location, exceptions.get(location).getProblems().size());
         // It is possible there are no problems.
+        addSuppressionSummaries(location);
         report.record(uri, exceptions.get(location).getProblems());
         exceptions.remove(location);
       } else {
@@ -2000,8 +2038,53 @@ public class ValidateLauncher {
         } catch (URISyntaxException e) {
           // Should not happen - ignore.
         }
+        addSuppressionSummaries(location);
         report.record(uri, exceptions.get(location).getProblems());
       }
+    }
+
+    /**
+     * Counts non-error problems per location and problem type.
+     *
+     * @return true if the problem exceeds the similar warning limit and must be omitted.
+     */
+    private boolean isSuppressedSimilarWarning(String location, ValidationProblem problem) {
+      if (maxSimilarWarnings <= 0) {
+        return false;
+      }
+      ExceptionType severity = problem.getProblem().getSeverity();
+      if (severity == ExceptionType.ERROR || severity == ExceptionType.FATAL) {
+        return false;
+      }
+      SimilarProblems similar = similarProblems.computeIfAbsent(location, k -> new HashMap<>())
+          .computeIfAbsent(problem.getProblem().getType(), k -> new SimilarProblems(problem));
+      similar.count++;
+      return similar.count > maxSimilarWarnings;
+    }
+
+    /**
+     * Adds one entry per problem type for which problems were omitted, giving the omitted count.
+     */
+    private void addSuppressionSummaries(String location) {
+      Map<ProblemType, SimilarProblems> byType = similarProblems.remove(location);
+      if (byType == null) {
+        return;
+      }
+      for (SimilarProblems similar : byType.values()) {
+        long omitted = similar.count - maxSimilarWarnings;
+        if (omitted > 0) {
+          ValidationProblem sample = similar.sample;
+          exceptions.get(location).addProblem(new ValidationProblem(sample.getProblem(),
+              sample.getTarget(), omitted + " additional similar "
+                  + sample.getProblem().getSeverity().getName().toLowerCase()
+                  + "(s) of type " + sample.getProblem().getType().getKey()
+                  + " omitted (--max-similar-warnings " + maxSimilarWarnings + ")"));
+        }
+      }
+    }
+
+    public void setMaxSimilarWarnings(long value) {
+      this.maxSimilarWarnings = value;
     }
 
     @Override
