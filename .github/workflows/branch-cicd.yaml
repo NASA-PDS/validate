@@ -10,13 +10,13 @@ name: 🔁 Branch integration testing
 # Driving Event
 # -------------
 #
-# What event starts this workflow: a push to any branch other than main
+# What event starts this workflow: a pull request targeting main being opened, updated with new
+# commits, or reopened. This includes pull requests from forks, which never push to this repository.
 
 on:
-    push:
+    pull_request:
         branches:
-            -   '**'
-            -   '!main'
+            -   main
     workflow_dispatch:
 
 
