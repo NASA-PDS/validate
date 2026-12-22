@@ -4,6 +4,10 @@
 
 [Full Changelog](https://github.com/NASA-PDS/validate/compare/v5.0.0...«unknown»)
 
+**Requirements:**
+
+- As a PDS data engineer/data provider, I want to reduce the number of similar warnings issued for a single data product [\#1713](https://github.com/NASA-PDS/validate/issues/1713)
+
 **Improvements:**
 
 - Refactor: AggregateManager static mutable state and ArrayList return types [\#1620](https://github.com/NASA-PDS/validate/issues/1620)
