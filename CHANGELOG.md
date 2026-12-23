@@ -1,8 +1,8 @@
 # Changelog
 
-## [release/5.1.0](https://github.com/NASA-PDS/validate/tree/release/5.1.0) (2026-12-22)
+## [v5.1.0](https://github.com/NASA-PDS/validate/tree/v5.1.0) (2026-12-22)
 
-[Full Changelog](https://github.com/NASA-PDS/validate/compare/v5.0.0...release/5.1.0)
+[Full Changelog](https://github.com/NASA-PDS/validate/compare/v5.0.0...v5.1.0)
 
 **Requirements:**
 
