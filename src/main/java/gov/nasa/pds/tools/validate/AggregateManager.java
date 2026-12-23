@@ -835,7 +835,7 @@ public class AggregateManager {
     try {
       // The new location (as a directory) will be applicable later on.
       parentToLocation = FileUtils.toFile(url).getParent() + File.separator;
-      m_location = "file:" + parentToLocation;
+      m_location = new File(parentToLocation).toURI().toURL().toString();
       LOG.debug("m_location {}", m_location);
     } catch (Exception e) {
       LOG.error("Cannot setLocation() to location. " + location + ": " + e.getMessage());
