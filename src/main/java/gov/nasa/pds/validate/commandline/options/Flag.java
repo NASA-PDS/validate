@@ -183,7 +183,8 @@ public enum Flag {
 
   RULE("R", "rule", "validation rule name", String.class,
       "Specifies the validation rules to apply. (pds4.bundle|pds4.collection|pds4.folder|pds4.label|pds3.volume)."
-          + " Default is pds4.label"),
+          + " If not specified, defaults to pds4.label for file targets and pds4.folder for directory targets."
+          + " Specifying a rule explicitly is recommended, especially for bundles and collections."),
 
   SKIP_PRODUCT_VALIDATION(null, "skip-product-validation",
       "Disables product validation when attempting to run pds4.bundle or pds4.collection validation. The software will perform member integrity checks but will not validate individual products or their labels."),
@@ -209,7 +210,7 @@ public enum Flag {
   // Flag to allow user to check in between fields for non-blank characters for
   // Table_Character validation.
   CHECK_INBETWEEN_FIELDS(null, "strict-field-checks",
-      "Specific to character tables (Table_Character) validation, enable checks to ensure no unexpected alphanumeric characters appear in between in between fields."),
+      "Specific to character tables (Table_Character) validation, enable checks to ensure no unexpected alphanumeric characters appear in between fields."),
 
   ENABLE_STACK_PRINTING(null, "debug-mode",
       "Enable stack trace printing to an external log file if an unexpected exception is caught."),

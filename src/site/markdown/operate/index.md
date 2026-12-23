@@ -151,6 +151,7 @@ Use your harvest configuration file for authentication (same config you use with
 | `--verbose` or `-v` | Set severity level (1=INFO, 2=WARNING, 3=ERROR) | `--verbose 1` |
 | `--skip-content-validation` | Skip data content checks (faster) | `--skip-content-validation` |
 | `--skip-context-validation` | Skip context product reference checks | `--skip-context-validation` |
+| `--strict-field-checks` | Warn about unexpected characters between fields in character tables (configuration file: `validate.strictFieldChecks = true`) | `--strict-field-checks` |
 | `--config` or `-c` | Use configuration file | `--config myconfig.txt` |
 | `--schematron` or `-S` | Specify custom schematron | `--schematron custom.sch` |
 | `--schema` or `-x` | Specify custom schema | `--schema custom.xsd` |
