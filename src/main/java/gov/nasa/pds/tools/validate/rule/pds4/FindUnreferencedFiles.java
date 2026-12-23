@@ -49,8 +49,9 @@ public class FindUnreferencedFiles extends AbstractValidationRule {
 
         while (-1 < begin) {
           end = content.indexOf(closeTag, begin);
-          referencedBySkipped.add("file:"
-              + Paths.get(path, content.substring(begin + openTag.length(), end)).toString());
+          referencedBySkipped.add(
+              Paths.get(path, content.substring(begin + openTag.length(), end)).toFile().toURI()
+                  .toURL().toString());
           begin = content.indexOf(openTag, end + closeTag.length());
         }
       } catch (IOException e) {
