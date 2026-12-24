@@ -1,0 +1,4 @@
+# Test data must be checked out byte for byte. Labels record exact file sizes,
+# offsets, record lengths and checksums, so converting line endings (the default
+# for Git for Windows, core.autocrlf=true) makes the data invalid.
+src/test/resources/** -text
