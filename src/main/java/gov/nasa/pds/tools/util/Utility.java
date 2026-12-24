@@ -267,7 +267,7 @@ public class Utility {
     }
     if (label != null 
         && -1 < extIndex
-        && FileUtils.toFile(label).getPath().toLowerCase().endsWith(FileUtils.toFile(source).getPath().substring(extIndex).toLowerCase())) {
+        && label.getPath().toLowerCase().endsWith(source.getPath().substring(extIndex).toLowerCase())) {
       if (TargetExaminer.isTargetBundleType (source, true)) {
         return TargetType.BUNDLE;
       }
